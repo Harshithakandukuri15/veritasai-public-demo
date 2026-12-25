@@ -1,0 +1,2521 @@
+{
+  "page": 1,
+  "page_size": 100,
+  "total": 100,
+  "total_pages": 1,
+  "items": [
+    {
+      "paper_id": "2411.18583",
+      "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Nurshat Fateh Ali",
+        "Md. Mahdi Mohtasim",
+        "Shakil Mosharrof",
+        "T. Gopi Krishna"
+      ],
+      "published": "2024-11-27T18:27:07Z",
+      "updated": "2024-11-27T18:27:07Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2411.18583v1",
+      "pdf_url": "https://arxiv.org/pdf/2411.18583v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2502.00306",
+      "title": "Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Ali Naseh",
+        "Yuefeng Peng",
+        "Anshuman Suri",
+        "Harsh Chaudhari",
+        "Alina Oprea",
+        "Amir Houmansadr"
+      ],
+      "published": "2025-02-01T04:01:18Z",
+      "updated": "2025-06-30T16:37:59Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2502.00306v2",
+      "pdf_url": "https://arxiv.org/pdf/2502.00306v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2510.22344",
+      "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Mohammad Aghajani Asl",
+        "Majid Asgari-Bidhendi",
+        "Behrooz Minaei-Bidgoli"
+      ],
+      "published": "2025-10-25T15:59:33Z",
+      "updated": "2025-10-25T15:59:33Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2510.22344v1",
+      "pdf_url": "https://arxiv.org/pdf/2510.22344v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2601.05264",
+      "title": "Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Generation Systems",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Dean Wampler",
+        "Dave Nielson",
+        "Alireza Seddighi"
+      ],
+      "published": "2025-11-07T16:26:29Z",
+      "updated": "2025-11-07T16:26:29Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2601.05264v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.05264v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2503.16581",
+      "title": "Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zahra Khalila",
+        "Arbi Haza Nasution",
+        "Winda Monika",
+        "Aytug Onan",
+        "Yohei Murakami",
+        "Yasir Bin Ismail Radi",
+        "Noor Mohammad Osmani"
+      ],
+      "published": "2025-03-20T13:26:30Z",
+      "updated": "2025-03-20T13:26:30Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2503.16581v1",
+      "pdf_url": "https://arxiv.org/pdf/2503.16581v1",
+      "doi": "10.14569/IJACSA.2025.01602134"
+    },
+    {
+      "paper_id": "2502.01113",
+      "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Linhao Luo",
+        "Zicheng Zhao",
+        "Gholamreza Haffari",
+        "Dinh Phung",
+        "Chen Gong",
+        "Shirui Pan"
+      ],
+      "published": "2025-02-03T07:04:29Z",
+      "updated": "2025-12-11T03:45:04Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2502.01113v3",
+      "pdf_url": "https://arxiv.org/pdf/2502.01113v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2412.05838",
+      "title": "A Collaborative Multi-Agent Approach to Retrieval-Augmented Generation Across Diverse Data",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Aniruddha Salve",
+        "Saba Attar",
+        "Mahesh Deshmukh",
+        "Sayali Shivpuje",
+        "Arnab Mitra Utsab"
+      ],
+      "published": "2024-12-08T07:18:19Z",
+      "updated": "2024-12-08T07:18:19Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2412.05838v1",
+      "pdf_url": "https://arxiv.org/pdf/2412.05838v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2603.09891",
+      "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Shivani Upadhyay",
+        "Nandan Thakur",
+        "Ronak Pradeep",
+        "Nick Craswell",
+        "Daniel Campos",
+        "Jimmy Lin"
+      ],
+      "published": "2026-03-10T16:49:18Z",
+      "updated": "2026-03-10T16:49:18Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2603.09891v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.09891v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.19899",
+      "title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Gabriel Iturra-Bocaz",
+        "Petra Galuscakova"
+      ],
+      "published": "2026-04-21T18:22:15Z",
+      "updated": "2026-04-21T18:22:15Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.19899v1",
+      "pdf_url": "https://arxiv.org/pdf/2604.19899v1",
+      "doi": "10.1145/3805712.3808551"
+    },
+    {
+      "paper_id": "2411.08891",
+      "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Chaeyun Jang",
+        "Deukhwan Cho",
+        "Seanie Lee",
+        "Hyungi Lee",
+        "Juho Lee"
+      ],
+      "published": "2024-10-28T06:41:05Z",
+      "updated": "2026-12-23T04:51:16Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2411.08891v5",
+      "pdf_url": "https://arxiv.org/pdf/2411.08891v5",
+      "doi": null
+    },
+    {
+      "paper_id": "2411.16133",
+      "title": "Context Awareness Gate For Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Mohammad Hassan Heydari",
+        "Arshia Hemmat",
+        "Erfan Naman",
+        "Afsaneh Fatemi"
+      ],
+      "published": "2024-11-25T06:48:38Z",
+      "updated": "2025-01-06T18:23:41Z",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2411.16133v2",
+      "pdf_url": "https://arxiv.org/pdf/2411.16133v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2607.01852",
+      "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Valentin J. J. Kreileder",
+        "Johannes Reisinger",
+        "Andreas Fischer"
+      ],
+      "published": "2026-07-02T08:12:35Z",
+      "updated": "2026-07-02T08:12:35Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2607.01852v1",
+      "pdf_url": "https://arxiv.org/pdf/2607.01852v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2509.01030",
+      "title": "Identifying Origins of Place Names via Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Alexis Horde-Vo",
+        "Matt Duckham",
+        "Estrid He",
+        "Rafe Benli"
+      ],
+      "published": "2025-08-31T23:40:53Z",
+      "updated": "2025-09-03T06:31:55Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2509.01030v2",
+      "pdf_url": "https://arxiv.org/pdf/2509.01030v2",
+      "doi": "10.3233/FAIA260471"
+    },
+    {
+      "paper_id": "2505.04680",
+      "title": "Retrieval Augmented Generation Evaluation for Health Documents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Mario Ceresa",
+        "Lorenzo Bertolini",
+        "Valentin Comte",
+        "Nicholas Spadaro",
+        "Barbara Raffael",
+        "Brigitte Toussaint",
+        "Sergio Consoli",
+        "Amalia Muñoz Piñeiro",
+        "Alex Patak",
+        "Maddalena Querci",
+        "Tobias Wiesenthal"
+      ],
+      "published": "2025-05-07T16:12:53Z",
+      "updated": "2025-05-07T16:12:53Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2505.04680v1",
+      "pdf_url": "https://arxiv.org/pdf/2505.04680v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2412.14457",
+      "title": "VISA: Retrieval Augmented Generation with Visual Source Attribution",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xueguang Ma",
+        "Shengyao Zhuang",
+        "Bevan Koopman",
+        "Guido Zuccon",
+        "Wenhu Chen",
+        "Jimmy Lin"
+      ],
+      "published": "2024-12-19T02:17:35Z",
+      "updated": "2024-12-19T02:17:35Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2412.14457v1",
+      "pdf_url": "https://arxiv.org/pdf/2412.14457v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2406.13249",
+      "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Fuda Ye",
+        "Shuangyin Li",
+        "Yongqi Zhang",
+        "Lei Chen"
+      ],
+      "published": "2024-06-19T06:19:48Z",
+      "updated": "2024-10-30T06:41:45Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2406.13249v2",
+      "pdf_url": "https://arxiv.org/pdf/2406.13249v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2501.15470",
+      "title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xiaohan Yu",
+        "Zhihan Yang",
+        "Chong Chen"
+      ],
+      "published": "2025-01-26T10:16:42Z",
+      "updated": "2025-10-31T03:52:49Z",
+      "categories": [
+        "cs.IR",
+        "cs.MA"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2501.15470v2",
+      "pdf_url": "https://arxiv.org/pdf/2501.15470v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2305.06983",
+      "title": "Active Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zhengbao Jiang",
+        "Frank F. Xu",
+        "Luyu Gao",
+        "Zhiqing Sun",
+        "Qian Liu",
+        "Jane Dwivedi-Yu",
+        "Yiming Yang",
+        "Jamie Callan",
+        "Graham Neubig"
+      ],
+      "published": "2023-05-11T17:13:40Z",
+      "updated": "2023-10-22T00:11:13Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2305.06983v2",
+      "pdf_url": "https://arxiv.org/pdf/2305.06983v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2409.13707",
+      "title": "Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Paulina Toro Isaza",
+        "Michael Nidd",
+        "Noah Zheutlin",
+        "Jae-wook Ahn",
+        "Chidansh Amitkumar Bhatt",
+        "Yu Deng",
+        "Ruchi Mahindru",
+        "Martin Franz",
+        "Hans Florian",
+        "Salim Roukos"
+      ],
+      "published": "2024-09-06T13:06:29Z",
+      "updated": "2024-09-06T13:06:29Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2409.13707v1",
+      "pdf_url": "https://arxiv.org/pdf/2409.13707v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2508.09460",
+      "title": "Towards Self-cognitive Exploration: Metacognitive Knowledge Graph Retrieval Augmented Generation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xujie Yuan",
+        "Shimin Di",
+        "Jielong Tang",
+        "Libin Zheng",
+        "Jian Yin"
+      ],
+      "published": "2025-08-13T03:35:32Z",
+      "updated": "2025-08-13T03:35:32Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "topics": [
+        "retrieval_augmented_generation"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2508.09460v1",
+      "pdf_url": "https://arxiv.org/pdf/2508.09460v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2403.09676",
+      "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Linge Guo"
+      ],
+      "published": "2024-02-07T00:21:46Z",
+      "updated": "2024-02-07T00:21:46Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2403.09676v1",
+      "pdf_url": "https://arxiv.org/pdf/2403.09676v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2402.14679",
+      "title": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yiming Ai",
+        "Zhiwei He",
+        "Ziyin Zhang",
+        "Wenhong Zhu",
+        "Hongkun Hao",
+        "Kai Yu",
+        "Lingjun Chen",
+        "Rui Wang"
+      ],
+      "published": "2024-02-22T16:32:08Z",
+      "updated": "2024-12-10T11:26:52Z",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2402.14679v2",
+      "pdf_url": "https://arxiv.org/pdf/2402.14679v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2405.11357",
+      "title": "Large Language Models Lack Understanding of Character Composition of Words",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Andrew Shin",
+        "Kunitake Kaneko"
+      ],
+      "published": "2024-05-18T18:08:58Z",
+      "updated": "2024-07-23T14:39:06Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2405.11357v3",
+      "pdf_url": "https://arxiv.org/pdf/2405.11357v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2309.02144",
+      "title": "Making Large Language Models Better Reasoners with Alignment",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Peiyi Wang",
+        "Lei Li",
+        "Liang Chen",
+        "Feifan Song",
+        "Binghuai Lin",
+        "Yunbo Cao",
+        "Tianyu Liu",
+        "Zhifang Sui"
+      ],
+      "published": "2023-09-05T11:32:48Z",
+      "updated": "2023-09-05T11:32:48Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2309.02144v1",
+      "pdf_url": "https://arxiv.org/pdf/2309.02144v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2407.01505",
+      "title": "Self-Cognition in Large Language Models: An Exploratory Study",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Dongping Chen",
+        "Jiawen Shi",
+        "Yao Wan",
+        "Pan Zhou",
+        "Neil Zhenqiang Gong",
+        "Lichao Sun"
+      ],
+      "published": "2024-07-01T17:52:05Z",
+      "updated": "2024-07-01T17:52:05Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2407.01505v1",
+      "pdf_url": "https://arxiv.org/pdf/2407.01505v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2412.16117",
+      "title": "PruneVid: Visual Token Pruning for Efficient Video Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xiaohu Huang",
+        "Hao Zhou",
+        "Kai Han"
+      ],
+      "published": "2024-12-20T18:01:58Z",
+      "updated": "2024-12-20T18:01:58Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2412.16117v1",
+      "pdf_url": "https://arxiv.org/pdf/2412.16117v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2407.08029",
+      "title": "A Critical Review of Causal Reasoning Benchmarks for Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Linying Yang",
+        "Vik Shirvaikar",
+        "Oscar Clivio",
+        "Fabian Falck"
+      ],
+      "published": "2024-07-10T20:11:51Z",
+      "updated": "2024-07-10T20:11:51Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2407.08029v1",
+      "pdf_url": "https://arxiv.org/pdf/2407.08029v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2311.04589",
+      "title": "TEAL: Tokenize and Embed ALL for Multi-modal Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zhen Yang",
+        "Yingxue Zhang",
+        "Fandong Meng",
+        "Jie Zhou"
+      ],
+      "published": "2023-11-08T10:34:16Z",
+      "updated": "2024-01-04T07:31:07Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2311.04589v3",
+      "pdf_url": "https://arxiv.org/pdf/2311.04589v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2402.14800",
+      "title": "Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xudong Lu",
+        "Qi Liu",
+        "Yuhui Xu",
+        "Aojun Zhou",
+        "Siyuan Huang",
+        "Bo Zhang",
+        "Junchi Yan",
+        "Hongsheng Li"
+      ],
+      "published": "2024-02-22T18:56:07Z",
+      "updated": "2024-05-30T16:24:16Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2402.14800v2",
+      "pdf_url": "https://arxiv.org/pdf/2402.14800v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2512.06483",
+      "title": "Classifying German Language Proficiency Levels Using Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Elias-Leander Ahlers",
+        "Witold Brunsmann",
+        "Malte Schilling"
+      ],
+      "published": "2025-12-06T16:15:45Z",
+      "updated": "2025-12-06T16:15:45Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2512.06483v1",
+      "pdf_url": "https://arxiv.org/pdf/2512.06483v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2305.03715",
+      "title": "Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Oluwatosin Ogundare",
+        "Subuola Sofolahan"
+      ],
+      "published": "2023-05-05T17:55:49Z",
+      "updated": "2023-05-05T17:55:49Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2305.03715v1",
+      "pdf_url": "https://arxiv.org/pdf/2305.03715v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.14214",
+      "title": "CROP: Token-Efficient Reasoning in Large Language Models via Regularized Prompt Optimization",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Deep Shah",
+        "Sanket Badhe",
+        "Nehal Kathrotia",
+        "Priyanka Tiwari"
+      ],
+      "published": "2026-04-08T19:31:25Z",
+      "updated": "2026-04-08T19:31:25Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.14214v1",
+      "pdf_url": "https://arxiv.org/pdf/2604.14214v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2509.16679",
+      "title": "Reinforcement Learning Meets Large Language Models: A Survey of Advancements and Applications Across the LLM Lifecycle",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Keliang Liu",
+        "Dingkang Yang",
+        "Ziyun Qian",
+        "Weijie Yin",
+        "Yuchi Wang",
+        "Hongsheng Li",
+        "Jun Liu",
+        "Peng Zhai",
+        "Yang Liu",
+        "Lihua Zhang"
+      ],
+      "published": "2025-09-20T13:11:28Z",
+      "updated": "2025-09-20T13:11:28Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2509.16679v1",
+      "pdf_url": "https://arxiv.org/pdf/2509.16679v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2404.16891",
+      "title": "Attacks on Third-Party APIs of Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Wanru Zhao",
+        "Vidit Khazanchi",
+        "Haodi Xing",
+        "Xuanli He",
+        "Qiongkai Xu",
+        "Nicholas Donald Lane"
+      ],
+      "published": "2024-04-24T19:27:02Z",
+      "updated": "2024-04-24T19:27:02Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2404.16891v1",
+      "pdf_url": "https://arxiv.org/pdf/2404.16891v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2312.12141",
+      "title": "Neuron-Level Knowledge Attribution in Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zeping Yu",
+        "Sophia Ananiadou"
+      ],
+      "published": "2023-12-19T13:23:18Z",
+      "updated": "2024-09-24T20:36:03Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2312.12141v4",
+      "pdf_url": "https://arxiv.org/pdf/2312.12141v4",
+      "doi": null
+    },
+    {
+      "paper_id": "2306.13549",
+      "title": "A Survey on Multimodal Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Shukang Yin",
+        "Chaoyou Fu",
+        "Sirui Zhao",
+        "Ke Li",
+        "Xing Sun",
+        "Tong Xu",
+        "Enhong Chen"
+      ],
+      "published": "2023-06-23T15:21:52Z",
+      "updated": "2024-11-29T15:51:23Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2306.13549v4",
+      "pdf_url": "https://arxiv.org/pdf/2306.13549v4",
+      "doi": "10.1093/nsr/nwae403"
+    },
+    {
+      "paper_id": "2609.25134",
+      "title": "The Probabilistic Structure of Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Adnan Aboulalaâ"
+      ],
+      "published": "2026-09-20T21:53:57Z",
+      "updated": "2026-09-20T21:53:57Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.PR",
+        "stat.ML"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2609.25134v1",
+      "pdf_url": "https://arxiv.org/pdf/2609.25134v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2309.01446",
+      "title": "Open Sesame! Universal Black Box Jailbreaking of Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Raz Lapid",
+        "Ron Langberg",
+        "Moshe Sipper"
+      ],
+      "published": "2023-09-04T08:54:20Z",
+      "updated": "2024-08-05T11:34:10Z",
+      "categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.NE"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2309.01446v4",
+      "pdf_url": "https://arxiv.org/pdf/2309.01446v4",
+      "doi": null
+    },
+    {
+      "paper_id": "2310.00905",
+      "title": "All Languages Matter: On the Multilingual Safety of Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Wenxuan Wang",
+        "Zhaopeng Tu",
+        "Chang Chen",
+        "Youliang Yuan",
+        "Jen-tse Huang",
+        "Wenxiang Jiao",
+        "Michael R. Lyu"
+      ],
+      "published": "2023-10-02T05:23:34Z",
+      "updated": "2024-06-20T14:15:23Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2310.00905v2",
+      "pdf_url": "https://arxiv.org/pdf/2310.00905v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2406.16167",
+      "title": "FS-RAG: A Frame Semantics Based Approach for Improved Factual Accuracy in Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Harish Tayyar Madabushi"
+      ],
+      "published": "2024-06-23T17:18:19Z",
+      "updated": "2024-06-23T17:18:19Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "large_language_models"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2406.16167v1",
+      "pdf_url": "https://arxiv.org/pdf/2406.16167v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2404.07439",
+      "title": "Behavior Trees Enable Structured Programming of Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Richard Kelley"
+      ],
+      "published": "2024-04-11T02:44:13Z",
+      "updated": "2024-04-11T02:44:13Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2404.07439v1",
+      "pdf_url": "https://arxiv.org/pdf/2404.07439v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2611.02950",
+      "title": "Action Verification through Conjecture and Refutation for Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Minhyeon Oh",
+        "Chiyeong Heo",
+        "Geonwoo Noh",
+        "Hoyoung Kim",
+        "Jangwon Son",
+        "Jungseul Ok"
+      ],
+      "published": "2026-11-02T11:15:40Z",
+      "updated": "2026-11-02T11:15:40Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2611.02950v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.02950v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2312.11671",
+      "title": "Evaluating Language-Model Agents on Realistic Autonomous Tasks",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Megan Kinniment",
+        "Lucas Jun Koba Sato",
+        "Haoxing Du",
+        "Brian Goodrich",
+        "Max Hasin",
+        "Lawrence Chan",
+        "Luke Harold Miles",
+        "Tao R. Lin",
+        "Hjalmar Wijk",
+        "Joel Burget",
+        "Aaron Ho",
+        "Elizabeth Barnes",
+        "Paul Christiano"
+      ],
+      "published": "2023-12-18T19:27:09Z",
+      "updated": "2024-01-04T18:46:39Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2312.11671v2",
+      "pdf_url": "https://arxiv.org/pdf/2312.11671v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2412.13549",
+      "title": "EscapeBench: Towards Advancing Creative Intelligence of Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Cheng Qian",
+        "Peixuan Han",
+        "Qinyu Luo",
+        "Bingxiang He",
+        "Xiusi Chen",
+        "Yuji Zhang",
+        "Hongyi Du",
+        "Jiarui Yao",
+        "Xiaocheng Yang",
+        "Denghui Zhang",
+        "Yunzhu Li",
+        "Heng Ji"
+      ],
+      "published": "2024-12-18T06:50:39Z",
+      "updated": "2025-05-24T04:56:32Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2412.13549v2",
+      "pdf_url": "https://arxiv.org/pdf/2412.13549v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2610.27981",
+      "title": "Adaptive Stopping of Streamed Reasoning for Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "JunHyeok Oh",
+        "Byung-Jun Lee"
+      ],
+      "published": "2026-10-20T10:24:30Z",
+      "updated": "2026-10-20T10:24:30Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2610.27981v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.27981v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2512.09440",
+      "title": "Knowledge-Augmented Large Language Model Agents for Explainable Financial Decision-Making",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Qingyuan Zhang",
+        "Yuxi Wang",
+        "Cancan Hua",
+        "Yulin Huang",
+        "Ning Lyu"
+      ],
+      "published": "2025-12-10T09:08:33Z",
+      "updated": "2025-12-10T09:08:33Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2512.09440v1",
+      "pdf_url": "https://arxiv.org/pdf/2512.09440v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2408.16081",
+      "title": "Towards Logically Sound Natural Language Reasoning with Logic-Enhanced Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Agnieszka Mensfelt",
+        "Kostas Stathis",
+        "Vince Trencsenyi"
+      ],
+      "published": "2024-08-28T18:25:35Z",
+      "updated": "2025-05-29T14:53:45Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.GT",
+        "cs.LO"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2408.16081v2",
+      "pdf_url": "https://arxiv.org/pdf/2408.16081v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2605.30169",
+      "title": "Dissociative Identity: Language Model Agents Lack Grounding for Reputation Mechanisms",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Botao Amber Hu",
+        "Helena Rong",
+        "Max Van Kleek"
+      ],
+      "published": "2026-05-28T16:20:19Z",
+      "updated": "2026-07-02T23:58:01Z",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2605.30169v3",
+      "pdf_url": "https://arxiv.org/pdf/2605.30169v3",
+      "doi": "10.1145/3805689.3806748"
+    },
+    {
+      "paper_id": "2603.15421",
+      "title": "CLAG: Adaptive Memory Organization via Agent-Driven Clustering for Small Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Taeyun Roh",
+        "Wonjune Jang",
+        "Junha Jung",
+        "Jaewoo Kang"
+      ],
+      "published": "2026-03-16T15:30:20Z",
+      "updated": "2026-04-20T04:19:39Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2603.15421v2",
+      "pdf_url": "https://arxiv.org/pdf/2603.15421v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2502.10420",
+      "title": "Position: Stop Acting Like Language Model Agents Are Normal Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Elija Perrier",
+        "Michael Timothy Bennett"
+      ],
+      "published": "2025-02-04T08:14:18Z",
+      "updated": "2025-02-04T08:14:18Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2502.10420v1",
+      "pdf_url": "https://arxiv.org/pdf/2502.10420v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2611.22425",
+      "title": "LMMR: Learned Multigranular Memory Retrieval for Small Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Pengfeng Song",
+        "Yunkai Zhuang",
+        "Liye Shi"
+      ],
+      "published": "2026-11-17T09:00:31Z",
+      "updated": "2026-11-17T09:00:31Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2611.22425v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.22425v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2605.07725",
+      "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Qiyong Zhong",
+        "Mao Zheng",
+        "Mingyang Song",
+        "Xin Lin",
+        "Jie Sun",
+        "Houcheng Jiang",
+        "Xiang Wang",
+        "Junfeng Fang"
+      ],
+      "published": "2026-05-08T13:30:42Z",
+      "updated": "2026-08-18T09:21:07Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2605.07725v3",
+      "pdf_url": "https://arxiv.org/pdf/2605.07725v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2509.22504",
+      "title": "Estimating the Empowerment of Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Jinyeop Song",
+        "Jeff Gore",
+        "Max Kleiman-Weiner"
+      ],
+      "published": "2025-09-26T15:46:14Z",
+      "updated": "2026-05-28T15:39:50Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2509.22504v3",
+      "pdf_url": "https://arxiv.org/pdf/2509.22504v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2605.26785",
+      "title": "EmoDistill: Offline Emotion Skill Distillation for Language Model Agents in Adversarial Negotiation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yunbo Long",
+        "Haolang Zhao",
+        "Lukas Beckenbauer",
+        "Liming Xu",
+        "Alexandra Brintrup"
+      ],
+      "published": "2026-05-26T09:54:53Z",
+      "updated": "2026-09-03T07:34:28Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2605.26785v2",
+      "pdf_url": "https://arxiv.org/pdf/2605.26785v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2603.09043",
+      "title": "Time, Identity and Consciousness in Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Elija Perrier",
+        "Michael Timothy Bennett"
+      ],
+      "published": "2026-03-10T00:25:37Z",
+      "updated": "2026-03-10T00:25:37Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2603.09043v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.09043v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.04247",
+      "title": "Combee: Scaling Prompt Learning for Self-Improving Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Hanchen Li",
+        "Runyuan He",
+        "Qizheng Zhang",
+        "Changxiu Ji",
+        "Qiuyang Mang",
+        "Xiaokun Chen",
+        "Lakshya A Agrawal",
+        "Wei-Liang Liao",
+        "Eric Yang",
+        "Alvin Cheung",
+        "James Zou",
+        "Kunle Olukotun",
+        "Ion Stoica",
+        "Joseph E. Gonzalez"
+      ],
+      "published": "2026-04-05T20:07:48Z",
+      "updated": "2026-09-25T06:42:10Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.04247v2",
+      "pdf_url": "https://arxiv.org/pdf/2604.04247v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2508.15510",
+      "title": "Super-additive Cooperation in Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Filippo Tonini",
+        "Lukas Galke"
+      ],
+      "published": "2025-08-21T12:36:44Z",
+      "updated": "2025-08-21T12:36:44Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2508.15510v1",
+      "pdf_url": "https://arxiv.org/pdf/2508.15510v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2606.11816",
+      "title": "WorldReasoner: Evaluating Whether Language Model Agents Forecast Events with Valid Reasoning",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yizhou Chi",
+        "Eric Chamoun",
+        "Zifeng Ding",
+        "Andreas Vlachos"
+      ],
+      "published": "2026-06-10T08:50:29Z",
+      "updated": "2026-06-10T08:50:29Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2606.11816v1",
+      "pdf_url": "https://arxiv.org/pdf/2606.11816v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2311.18751",
+      "title": "Exposing Limitations of Language Model Agents in Sequential-Task Compositions on the Web",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Hiroki Furuta",
+        "Yutaka Matsuo",
+        "Aleksandra Faust",
+        "Izzeddin Gur"
+      ],
+      "published": "2023-11-30T17:50:47Z",
+      "updated": "2024-12-31T04:24:16Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2311.18751v3",
+      "pdf_url": "https://arxiv.org/pdf/2311.18751v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2606.09421",
+      "title": "What Should a Skill Remember? Quality--Cost Trade-offs in Cost-Aware Skill Rewriting for Language Model Agents",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Qinghua Xing",
+        "Yinda Chen",
+        "Yaping Jin",
+        "Zhenhe Wu",
+        "Bohan Lin",
+        "Hang Zhou",
+        "Xinghao Chen",
+        "Hanting Chen",
+        "Zhiwei Xiong"
+      ],
+      "published": "2026-06-08T12:36:51Z",
+      "updated": "2026-07-17T09:08:17Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "ai_agents"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2606.09421v3",
+      "pdf_url": "https://arxiv.org/pdf/2606.09421v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2511.11017",
+      "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in E-Commerce",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Dimitar Peshevski",
+        "Riste Stojanov",
+        "Dimitar Trajanov"
+      ],
+      "published": "2025-11-14T07:09:13Z",
+      "updated": "2025-11-14T07:09:13Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2511.11017v1",
+      "pdf_url": "https://arxiv.org/pdf/2511.11017v1",
+      "doi": "10.5281/zenodo.16913321"
+    },
+    {
+      "paper_id": "2511.06455",
+      "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Milena Trajanoska",
+        "Riste Stojanov",
+        "Dimitar Trajanov"
+      ],
+      "published": "2025-11-09T16:41:46Z",
+      "updated": "2025-11-09T16:41:46Z",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2511.06455v1",
+      "pdf_url": "https://arxiv.org/pdf/2511.06455v1",
+      "doi": "10.5281/zenodo.16913321"
+    },
+    {
+      "paper_id": "2406.01391",
+      "title": "Knowledge Graph in Astronomical Research with Large Language Models: Quantifying Driving Forces in Interdisciplinary Scientific Discovery",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zechang Sun",
+        "Yuan-Sen Ting",
+        "Yaobo Liang",
+        "Nan Duan",
+        "Song Huang",
+        "Zheng Cai"
+      ],
+      "published": "2024-06-03T14:55:57Z",
+      "updated": "2024-06-15T14:07:00Z",
+      "categories": [
+        "astro-ph.IM",
+        "cs.DL"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2406.01391v2",
+      "pdf_url": "https://arxiv.org/pdf/2406.01391v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2405.17249",
+      "title": "Assessing LLMs Suitability for Knowledge Graph Completion",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Vasile Ionut Remus Iga",
+        "Gheorghe Cosmin Silaghi"
+      ],
+      "published": "2024-05-27T15:04:50Z",
+      "updated": "2024-07-18T09:48:02Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2405.17249v2",
+      "pdf_url": "https://arxiv.org/pdf/2405.17249v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2612.04731",
+      "title": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Gandharva Naveen",
+        "Abdulsobur Oyewale",
+        "Ronit Banerjee",
+        "Aakash Thatte",
+        "Ananya Ananya",
+        "Ziwei Xu",
+        "Diego Moussallem",
+        "Yogesh Kulkarni",
+        "Tommaso Soru"
+      ],
+      "published": "2026-12-02T23:08:17Z",
+      "updated": "2026-12-02T23:08:17Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2612.04731v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04731v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2611.33584",
+      "title": "LLM Agents for Financial Knowledge Graphs: A Survey",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yunbai Zhang",
+        "Heze Ma",
+        "Nan Jiang",
+        "Wenxuan Liu",
+        "Ze Chen",
+        "Yunyi Gao",
+        "Winnie Gao",
+        "Han-Tai Shiao"
+      ],
+      "published": "2026-11-25T00:49:17Z",
+      "updated": "2026-11-26T19:23:52Z",
+      "categories": [
+        "q-fin.GN"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2611.33584v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.33584v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2603.08321",
+      "title": "CORE-Acu: Structured Reasoning Traces and Knowledge Graph Safety Verification for Acupuncture Clinical Decision Support",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Liuyi Xu",
+        "Yun Guo",
+        "Ming Chen",
+        "Zihan Dun",
+        "Yining Qian",
+        "An-Yang Lu",
+        "Shuang Li",
+        "Lijun Liu"
+      ],
+      "published": "2026-03-09T12:42:23Z",
+      "updated": "2026-03-09T12:42:23Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2603.08321v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.08321v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2502.05239",
+      "title": "Enhancing Knowledge Graph Construction: Evaluating with Emphasis on Hallucination, Omission, and Graph Similarity Metrics",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Hussam Ghanem",
+        "Christophe Cruz"
+      ],
+      "published": "2025-02-07T11:19:01Z",
+      "updated": "2025-02-07T11:19:01Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2502.05239v1",
+      "pdf_url": "https://arxiv.org/pdf/2502.05239v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2403.07311",
+      "title": "Knowledge Graph Large Language Model (KG-LLM) for Link Prediction",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Dong Shu",
+        "Tianle Chen",
+        "Mingyu Jin",
+        "Chong Zhang",
+        "Mengnan Du",
+        "Yongfeng Zhang"
+      ],
+      "published": "2024-03-12T04:47:29Z",
+      "updated": "2025-06-16T02:37:13Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2403.07311v9",
+      "pdf_url": "https://arxiv.org/pdf/2403.07311v9",
+      "doi": null
+    },
+    {
+      "paper_id": "2405.02738",
+      "title": "Relations Prediction for Knowledge Graph Completion using Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Sakher Khalil Alqaaidi",
+        "Krzysztof Kochut"
+      ],
+      "published": "2024-05-04T19:04:51Z",
+      "updated": "2024-05-04T19:04:51Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2405.02738v1",
+      "pdf_url": "https://arxiv.org/pdf/2405.02738v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.19137",
+      "title": "Construction of Knowledge Graph based on Language Model",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Qiubai Zhu",
+        "Qingwang Wang",
+        "Haibin Yuan",
+        "Wei Chen",
+        "Tao Shen"
+      ],
+      "published": "2026-04-21T06:38:07Z",
+      "updated": "2026-04-21T06:38:07Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.19137v1",
+      "pdf_url": "https://arxiv.org/pdf/2604.19137v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2211.02744",
+      "title": "KGLM: Integrating Knowledge Graph Structure in Language Models for Link Prediction",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Jason Youn",
+        "Ilias Tagkopoulos"
+      ],
+      "published": "2022-11-04T20:38:12Z",
+      "updated": "2023-05-17T16:34:49Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2211.02744v2",
+      "pdf_url": "https://arxiv.org/pdf/2211.02744v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2304.09048",
+      "title": "CodeKGC: Code Language Model for Generative Knowledge Graph Construction",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Zhen Bi",
+        "Jing Chen",
+        "Yinuo Jiang",
+        "Feiyu Xiong",
+        "Wei Guo",
+        "Huajun Chen",
+        "Ningyu Zhang"
+      ],
+      "published": "2023-04-18T15:12:34Z",
+      "updated": "2024-01-18T16:14:35Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2304.09048v2",
+      "pdf_url": "https://arxiv.org/pdf/2304.09048v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2306.04136",
+      "title": "Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Jinheon Baek",
+        "Alham Fikri Aji",
+        "Amir Saffari"
+      ],
+      "published": "2023-06-07T04:15:21Z",
+      "updated": "2023-06-07T04:15:21Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2306.04136v1",
+      "pdf_url": "https://arxiv.org/pdf/2306.04136v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2402.02389",
+      "title": "KICGPT: Large Language Model with Knowledge in Context for Knowledge Graph Completion",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yanbin Wei",
+        "Qiushi Huang",
+        "James T. Kwok",
+        "Yu Zhang"
+      ],
+      "published": "2024-02-04T08:01:07Z",
+      "updated": "2024-02-23T09:01:44Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2402.02389v2",
+      "pdf_url": "https://arxiv.org/pdf/2402.02389v2",
+      "doi": "10.18653/v1/2023.findings-emnlp.580"
+    },
+    {
+      "paper_id": "2305.04989",
+      "title": "Knowledge Graph Guided Semantic Evaluation of Language Models For User Trust",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Kaushik Roy",
+        "Tarun Garg",
+        "Vedant Palit",
+        "Yuxin Zi",
+        "Vignesh Narayanan",
+        "Amit Sheth"
+      ],
+      "published": "2023-05-08T18:53:14Z",
+      "updated": "2023-05-08T18:53:14Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2305.04989v1",
+      "pdf_url": "https://arxiv.org/pdf/2305.04989v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2406.17231",
+      "title": "CogMG: Collaborative Augmentation Between Large Language Model and Knowledge Graph",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Tong Zhou",
+        "Yubo Chen",
+        "Kang Liu",
+        "Jun Zhao"
+      ],
+      "published": "2024-06-25T02:37:12Z",
+      "updated": "2024-06-25T02:37:12Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2406.17231v1",
+      "pdf_url": "https://arxiv.org/pdf/2406.17231v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2305.07912",
+      "title": "Pre-trained Language Model with Prompts for Temporal Knowledge Graph Completion",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Wenjie Xu",
+        "Ben Liu",
+        "Miao Peng",
+        "Xu Jia",
+        "Min Peng"
+      ],
+      "published": "2023-05-13T12:53:11Z",
+      "updated": "2024-03-04T03:14:25Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2305.07912v2",
+      "pdf_url": "https://arxiv.org/pdf/2305.07912v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2308.13916",
+      "title": "Exploring Large Language Models for Knowledge Graph Completion",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Liang Yao",
+        "Jiazhen Peng",
+        "Chengsheng Mao",
+        "Yuan Luo"
+      ],
+      "published": "2023-08-26T16:51:17Z",
+      "updated": "2025-02-13T10:45:15Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2308.13916v5",
+      "pdf_url": "https://arxiv.org/pdf/2308.13916v5",
+      "doi": null
+    },
+    {
+      "paper_id": "2010.05732",
+      "title": "On the Complementary Nature of Knowledge Graph Embedding, Fine Grain Entity Types, and Language Modeling",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Rajat Patel",
+        "Francis Ferraro"
+      ],
+      "published": "2020-10-12T14:26:48Z",
+      "updated": "2020-10-12T14:26:48Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "knowledge_graphs"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2010.05732v1",
+      "pdf_url": "https://arxiv.org/pdf/2010.05732v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.17982",
+      "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yu Zhang",
+        "Chuyang Sun",
+        "Kehai Chen",
+        "Xuefeng Bai",
+        "Yang Xiang",
+        "Min Zhang"
+      ],
+      "published": "2026-04-20T09:04:49Z",
+      "updated": "2026-04-20T09:04:49Z",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.17982v1",
+      "pdf_url": "https://arxiv.org/pdf/2604.17982v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2506.22486",
+      "title": "Hallucination Detection with Small Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Ming Cheung"
+      ],
+      "published": "2025-06-24T02:19:26Z",
+      "updated": "2025-06-24T02:19:26Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2506.22486v1",
+      "pdf_url": "https://arxiv.org/pdf/2506.22486v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2507.20836",
+      "title": "First Hallucination Tokens Are Different from Conditional Ones",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Jakob Snel",
+        "Seong Joon Oh"
+      ],
+      "published": "2025-07-28T13:44:21Z",
+      "updated": "2025-10-06T14:29:58Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2507.20836v4",
+      "pdf_url": "https://arxiv.org/pdf/2507.20836v4",
+      "doi": null
+    },
+    {
+      "paper_id": "2610.25770",
+      "title": "VHA: VQA-based Hallucination Assessment for Generative Image Super-Resolution",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Donghun Ryou",
+        "Inju Ha",
+        "Jaeyoo Park",
+        "Bohyung Han"
+      ],
+      "published": "2026-10-19T04:34:57Z",
+      "updated": "2026-10-19T04:34:57Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2610.25770v1",
+      "pdf_url": "https://arxiv.org/pdf/2610.25770v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2506.00448",
+      "title": "Fact-Controlled Diagnosis of Hallucinations in Medical Text Summarization",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Suhas BN",
+        "Han-Chin Shing",
+        "Lei Xu",
+        "Mitch Strong",
+        "Jon Burnsky",
+        "Jessica Ofor",
+        "Jordan R. Mason",
+        "Susan Chen",
+        "Sundararajan Srinivasan",
+        "Chaitanya Shivade",
+        "Jack Moriarty",
+        "Joseph Paul Cohen"
+      ],
+      "published": "2025-05-31T08:04:37Z",
+      "updated": "2025-05-31T08:04:37Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2506.00448v1",
+      "pdf_url": "https://arxiv.org/pdf/2506.00448v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2610.27041",
+      "title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Allison Chen",
+        "William Yang",
+        "Salma Abdel Magid",
+        "Jonathan Williams",
+        "Olga Russakovsky",
+        "Esin Tureci"
+      ],
+      "published": "2026-10-19T17:34:35Z",
+      "updated": "2026-12-03T18:41:54Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2610.27041v3",
+      "pdf_url": "https://arxiv.org/pdf/2610.27041v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2606.06959",
+      "title": "OpenHalDet: A Unified Benchmark for Hallucination Detection across Diverse Generation Scenarios",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Xinyi Li",
+        "Zhen Fang",
+        "Yongxin Deng",
+        "Jinyuan Luo",
+        "Hongnan Ma",
+        "Changdae Oh",
+        "Zijing Shi",
+        "Shanshan Ye",
+        "Hanchen Wang",
+        "Shu-Lin Chen",
+        "Yadan Luo",
+        "Mengyue Yang",
+        "Sean Du",
+        "Sharon Li",
+        "Ling Chen"
+      ],
+      "published": "2026-06-05T06:38:40Z",
+      "updated": "2026-06-05T06:38:40Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2606.06959v1",
+      "pdf_url": "https://arxiv.org/pdf/2606.06959v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2506.09886",
+      "title": "Probabilistic distances-based hallucination detection in LLMs with RAG",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Rodion Oblovatny",
+        "Alexandra Kuleshova",
+        "Konstantin Polev",
+        "Alexey Zaytsev"
+      ],
+      "published": "2025-06-11T15:59:15Z",
+      "updated": "2026-02-24T19:13:55Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2506.09886v2",
+      "pdf_url": "https://arxiv.org/pdf/2506.09886v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2512.03107",
+      "title": "Detecting AI Hallucinations in Finance: An Information-Theoretic Method Cuts Hallucination Rate by 92%",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Mainak Singha"
+      ],
+      "published": "2025-12-02T05:25:48Z",
+      "updated": "2025-12-02T05:25:48Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2512.03107v1",
+      "pdf_url": "https://arxiv.org/pdf/2512.03107v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2608.18115",
+      "title": "Temporal Multi-Signal Fusion for Token-Level Hallucination Detection",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Igor Itkin"
+      ],
+      "published": "2026-06-30T19:22:39Z",
+      "updated": "2026-06-30T19:22:39Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2608.18115v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.18115v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2510.18439",
+      "title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yasser Hamidullah",
+        "Koel Dutta Chowdhury",
+        "Yusser Al Ghussin",
+        "Shakib Yazdani",
+        "Cennet Oguz",
+        "Josef van Genabith",
+        "Cristina España-Bonet"
+      ],
+      "published": "2025-10-21T09:13:46Z",
+      "updated": "2026-05-30T10:51:46Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2510.18439v3",
+      "pdf_url": "https://arxiv.org/pdf/2510.18439v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2604.06277",
+      "title": "Weakly Supervised Distillation of Hallucination Signals into Transformer Representations",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Shoaib Sadiq Salehmohamed",
+        "Jinal Prashant Thakkar",
+        "Hansika Aredla",
+        "Shaik Mohammed Omar",
+        "Naveen Bera",
+        "Pulijala Sai Nikhila",
+        "Kondaguduru Abhiram",
+        "Shaik Gayaz Ali",
+        "Shalmali Ayachit"
+      ],
+      "published": "2026-04-07T08:14:48Z",
+      "updated": "2026-11-08T18:12:22Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2604.06277v2",
+      "pdf_url": "https://arxiv.org/pdf/2604.06277v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2505.17345",
+      "title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Justin D. Norman",
+        "Michael U. Rivera",
+        "D. Alex Hughes"
+      ],
+      "published": "2025-05-22T23:36:28Z",
+      "updated": "2025-11-04T23:46:11Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2505.17345v2",
+      "pdf_url": "https://arxiv.org/pdf/2505.17345v2",
+      "doi": null
+    },
+    {
+      "paper_id": "2603.22812",
+      "title": "Efficient Hallucination Detection: Adaptive Bayesian Estimation of Semantic Entropy with Guided Semantic Exploration",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Qiyao Sun",
+        "Xingming Li",
+        "Xixiang He",
+        "Ao Cheng",
+        "Xuanyu Ji",
+        "Hailun Lu",
+        "Runke Huang",
+        "Qingyong Hu"
+      ],
+      "published": "2026-03-24T05:21:19Z",
+      "updated": "2026-03-24T05:21:19Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2603.22812v1",
+      "pdf_url": "https://arxiv.org/pdf/2603.22812v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2608.23897",
+      "title": "Names Can Hurt: Spotting Slopsquatting Risks Caused by Package Name Hallucinations in Local Coding LLMs",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Akash Raj",
+        "Sargam Sahu"
+      ],
+      "published": "2026-08-24T23:10:49Z",
+      "updated": "2026-08-24T23:10:49Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2608.23897v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.23897v1",
+      "doi": "10.5281/zenodo.22087562"
+    },
+    {
+      "paper_id": "2308.15126",
+      "title": "Evaluation and Analysis of Hallucination in Large Vision-Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Junyang Wang",
+        "Yiyang Zhou",
+        "Guohai Xu",
+        "Pengcheng Shi",
+        "Chenlin Zhao",
+        "Haiyang Xu",
+        "Qinghao Ye",
+        "Ming Yan",
+        "Ji Zhang",
+        "Jihua Zhu",
+        "Jitao Sang",
+        "Haoyu Tang"
+      ],
+      "published": "2023-08-29T08:51:24Z",
+      "updated": "2023-10-10T11:57:26Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2308.15126v3",
+      "pdf_url": "https://arxiv.org/pdf/2308.15126v3",
+      "doi": null
+    },
+    {
+      "paper_id": "2605.17007",
+      "title": "HalluScore: Large Language Model Hallucination Question Answering Benchmark",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Aisha Alansari",
+        "Hamzah Luqman"
+      ],
+      "published": "2026-05-16T14:08:15Z",
+      "updated": "2026-05-16T14:08:15Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2605.17007v1",
+      "pdf_url": "https://arxiv.org/pdf/2605.17007v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2407.08039",
+      "title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Yuji Zhang",
+        "Sha Li",
+        "Jiateng Liu",
+        "Pengfei Yu",
+        "Yi R. Fung",
+        "Jing Li",
+        "Manling Li",
+        "Heng Ji"
+      ],
+      "published": "2024-07-10T20:37:42Z",
+      "updated": "2024-07-10T20:37:42Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2407.08039v1",
+      "pdf_url": "https://arxiv.org/pdf/2407.08039v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2510.19318",
+      "title": "HAD: HAllucination Detection Language Models Based on a Comprehensive Hallucination Taxonomy",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Fan Xu",
+        "Xinyu Hu",
+        "Zhenghan Yu",
+        "Li Lin",
+        "Xu Zhang",
+        "Yang Zhang",
+        "Wei Zhou",
+        "Jinjie Gu",
+        "Xiaojun Wan"
+      ],
+      "published": "2025-10-22T07:28:37Z",
+      "updated": "2025-10-22T07:28:37Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2510.19318v1",
+      "pdf_url": "https://arxiv.org/pdf/2510.19318v1",
+      "doi": null
+    },
+    {
+      "paper_id": "2305.13534",
+      "title": "How Language Model Hallucinations Can Snowball",
+      "abstract": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+      "authors": [
+        "Muru Zhang",
+        "Ofir Press",
+        "William Merrill",
+        "Alisa Liu",
+        "Noah A. Smith"
+      ],
+      "published": "2023-05-22T23:14:28Z",
+      "updated": "2023-05-22T23:14:28Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "evidence_verification"
+      ],
+      "source": "arxiv",
+      "url": "http://arxiv.org/abs/2305.13534v1",
+      "pdf_url": "https://arxiv.org/pdf/2305.13534v1",
+      "doi": null
+    }
+  ]
+}

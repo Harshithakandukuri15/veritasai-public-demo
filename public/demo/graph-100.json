@@ -1,0 +1,1576 @@
+{
+  "nodes": [
+    {
+      "id": "paper:2411.18583",
+      "kind": "paper",
+      "label": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+      "paper_id": "2411.18583",
+      "url": "http://arxiv.org/abs/2411.18583v1",
+      "published": "2024-11-27T18:27:07Z"
+    },
+    {
+      "id": "paper:2502.00306",
+      "kind": "paper",
+      "label": "Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation",
+      "paper_id": "2502.00306",
+      "url": "http://arxiv.org/abs/2502.00306v2",
+      "published": "2025-02-01T04:01:18Z"
+    },
+    {
+      "id": "paper:2510.22344",
+      "kind": "paper",
+      "label": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+      "paper_id": "2510.22344",
+      "url": "http://arxiv.org/abs/2510.22344v1",
+      "published": "2025-10-25T15:59:33Z"
+    },
+    {
+      "id": "paper:2601.05264",
+      "kind": "paper",
+      "label": "Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Generation Systems",
+      "paper_id": "2601.05264",
+      "url": "http://arxiv.org/abs/2601.05264v1",
+      "published": "2025-11-07T16:26:29Z"
+    },
+    {
+      "id": "paper:2503.16581",
+      "kind": "paper",
+      "label": "Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models",
+      "paper_id": "2503.16581",
+      "url": "http://arxiv.org/abs/2503.16581v1",
+      "published": "2025-03-20T13:26:30Z"
+    },
+    {
+      "id": "paper:2502.01113",
+      "kind": "paper",
+      "label": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+      "paper_id": "2502.01113",
+      "url": "http://arxiv.org/abs/2502.01113v3",
+      "published": "2025-02-03T07:04:29Z"
+    },
+    {
+      "id": "paper:2412.05838",
+      "kind": "paper",
+      "label": "A Collaborative Multi-Agent Approach to Retrieval-Augmented Generation Across Diverse Data",
+      "paper_id": "2412.05838",
+      "url": "http://arxiv.org/abs/2412.05838v1",
+      "published": "2024-12-08T07:18:19Z"
+    },
+    {
+      "id": "paper:2603.09891",
+      "kind": "paper",
+      "label": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+      "paper_id": "2603.09891",
+      "url": "http://arxiv.org/abs/2603.09891v1",
+      "published": "2026-03-10T16:49:18Z"
+    },
+    {
+      "id": "paper:2604.19899",
+      "kind": "paper",
+      "label": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+      "paper_id": "2604.19899",
+      "url": "http://arxiv.org/abs/2604.19899v1",
+      "published": "2026-04-21T18:22:15Z"
+    },
+    {
+      "id": "paper:2411.08891",
+      "kind": "paper",
+      "label": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+      "paper_id": "2411.08891",
+      "url": "http://arxiv.org/abs/2411.08891v5",
+      "published": "2024-10-28T06:41:05Z"
+    },
+    {
+      "id": "paper:2411.16133",
+      "kind": "paper",
+      "label": "Context Awareness Gate For Retrieval Augmented Generation",
+      "paper_id": "2411.16133",
+      "url": "http://arxiv.org/abs/2411.16133v2",
+      "published": "2024-11-25T06:48:38Z"
+    },
+    {
+      "id": "paper:2607.01852",
+      "kind": "paper",
+      "label": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+      "paper_id": "2607.01852",
+      "url": "http://arxiv.org/abs/2607.01852v1",
+      "published": "2026-07-02T08:12:35Z"
+    },
+    {
+      "id": "paper:2509.01030",
+      "kind": "paper",
+      "label": "Identifying Origins of Place Names via Retrieval Augmented Generation",
+      "paper_id": "2509.01030",
+      "url": "http://arxiv.org/abs/2509.01030v2",
+      "published": "2025-08-31T23:40:53Z"
+    },
+    {
+      "id": "paper:2505.04680",
+      "kind": "paper",
+      "label": "Retrieval Augmented Generation Evaluation for Health Documents",
+      "paper_id": "2505.04680",
+      "url": "http://arxiv.org/abs/2505.04680v1",
+      "published": "2025-05-07T16:12:53Z"
+    },
+    {
+      "id": "paper:2412.14457",
+      "kind": "paper",
+      "label": "VISA: Retrieval Augmented Generation with Visual Source Attribution",
+      "paper_id": "2412.14457",
+      "url": "http://arxiv.org/abs/2412.14457v1",
+      "published": "2024-12-19T02:17:35Z"
+    },
+    {
+      "id": "paper:2406.13249",
+      "kind": "paper",
+      "label": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+      "paper_id": "2406.13249",
+      "url": "http://arxiv.org/abs/2406.13249v2",
+      "published": "2024-06-19T06:19:48Z"
+    },
+    {
+      "id": "paper:2501.15470",
+      "kind": "paper",
+      "label": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+      "paper_id": "2501.15470",
+      "url": "http://arxiv.org/abs/2501.15470v2",
+      "published": "2025-01-26T10:16:42Z"
+    },
+    {
+      "id": "paper:2305.06983",
+      "kind": "paper",
+      "label": "Active Retrieval Augmented Generation",
+      "paper_id": "2305.06983",
+      "url": "http://arxiv.org/abs/2305.06983v2",
+      "published": "2023-05-11T17:13:40Z"
+    },
+    {
+      "id": "paper:2409.13707",
+      "kind": "paper",
+      "label": "Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support",
+      "paper_id": "2409.13707",
+      "url": "http://arxiv.org/abs/2409.13707v1",
+      "published": "2024-09-06T13:06:29Z"
+    },
+    {
+      "id": "paper:2508.09460",
+      "kind": "paper",
+      "label": "Towards Self-cognitive Exploration: Metacognitive Knowledge Graph Retrieval Augmented Generation",
+      "paper_id": "2508.09460",
+      "url": "http://arxiv.org/abs/2508.09460v1",
+      "published": "2025-08-13T03:35:32Z"
+    },
+    {
+      "id": "paper:2403.09676",
+      "kind": "paper",
+      "label": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+      "paper_id": "2403.09676",
+      "url": "http://arxiv.org/abs/2403.09676v1",
+      "published": "2024-02-07T00:21:46Z"
+    },
+    {
+      "id": "paper:2402.14679",
+      "kind": "paper",
+      "label": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+      "paper_id": "2402.14679",
+      "url": "http://arxiv.org/abs/2402.14679v2",
+      "published": "2024-02-22T16:32:08Z"
+    },
+    {
+      "id": "paper:2405.11357",
+      "kind": "paper",
+      "label": "Large Language Models Lack Understanding of Character Composition of Words",
+      "paper_id": "2405.11357",
+      "url": "http://arxiv.org/abs/2405.11357v3",
+      "published": "2024-05-18T18:08:58Z"
+    },
+    {
+      "id": "paper:2309.02144",
+      "kind": "paper",
+      "label": "Making Large Language Models Better Reasoners with Alignment",
+      "paper_id": "2309.02144",
+      "url": "http://arxiv.org/abs/2309.02144v1",
+      "published": "2023-09-05T11:32:48Z"
+    },
+    {
+      "id": "paper:2407.01505",
+      "kind": "paper",
+      "label": "Self-Cognition in Large Language Models: An Exploratory Study",
+      "paper_id": "2407.01505",
+      "url": "http://arxiv.org/abs/2407.01505v1",
+      "published": "2024-07-01T17:52:05Z"
+    },
+    {
+      "id": "paper:2412.16117",
+      "kind": "paper",
+      "label": "PruneVid: Visual Token Pruning for Efficient Video Large Language Models",
+      "paper_id": "2412.16117",
+      "url": "http://arxiv.org/abs/2412.16117v1",
+      "published": "2024-12-20T18:01:58Z"
+    },
+    {
+      "id": "paper:2407.08029",
+      "kind": "paper",
+      "label": "A Critical Review of Causal Reasoning Benchmarks for Large Language Models",
+      "paper_id": "2407.08029",
+      "url": "http://arxiv.org/abs/2407.08029v1",
+      "published": "2024-07-10T20:11:51Z"
+    },
+    {
+      "id": "paper:2311.04589",
+      "kind": "paper",
+      "label": "TEAL: Tokenize and Embed ALL for Multi-modal Large Language Models",
+      "paper_id": "2311.04589",
+      "url": "http://arxiv.org/abs/2311.04589v3",
+      "published": "2023-11-08T10:34:16Z"
+    },
+    {
+      "id": "paper:2402.14800",
+      "kind": "paper",
+      "label": "Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models",
+      "paper_id": "2402.14800",
+      "url": "http://arxiv.org/abs/2402.14800v2",
+      "published": "2024-02-22T18:56:07Z"
+    },
+    {
+      "id": "paper:2512.06483",
+      "kind": "paper",
+      "label": "Classifying German Language Proficiency Levels Using Large Language Models",
+      "paper_id": "2512.06483",
+      "url": "http://arxiv.org/abs/2512.06483v1",
+      "published": "2025-12-06T16:15:45Z"
+    },
+    {
+      "id": "paper:2305.03715",
+      "kind": "paper",
+      "label": "Large Language Models in Ambulatory Devices for Home Health Diagnostics: A case study of Sickle Cell Anemia Management",
+      "paper_id": "2305.03715",
+      "url": "http://arxiv.org/abs/2305.03715v1",
+      "published": "2023-05-05T17:55:49Z"
+    },
+    {
+      "id": "paper:2604.14214",
+      "kind": "paper",
+      "label": "CROP: Token-Efficient Reasoning in Large Language Models via Regularized Prompt Optimization",
+      "paper_id": "2604.14214",
+      "url": "http://arxiv.org/abs/2604.14214v1",
+      "published": "2026-04-08T19:31:25Z"
+    },
+    {
+      "id": "paper:2509.16679",
+      "kind": "paper",
+      "label": "Reinforcement Learning Meets Large Language Models: A Survey of Advancements and Applications Across the LLM Lifecycle",
+      "paper_id": "2509.16679",
+      "url": "http://arxiv.org/abs/2509.16679v1",
+      "published": "2025-09-20T13:11:28Z"
+    },
+    {
+      "id": "author:0c672b8510df319256a56b94a7517c9e6ff546f0580c580e4742da7ddb162694",
+      "kind": "author",
+      "label": "Nurshat Fateh Ali"
+    },
+    {
+      "id": "author:1691d1d4844477ca822afff4d8c4f57669b007368f26db591c42c04e3cc6addb",
+      "kind": "author",
+      "label": "Md. Mahdi Mohtasim"
+    },
+    {
+      "id": "author:e27ec5c28335565183bae98442740b1da957bab65c9ae802cf049a101f32af0c",
+      "kind": "author",
+      "label": "Shakil Mosharrof"
+    },
+    {
+      "id": "author:133a326dd66de797f5cc16ca0a446703fb5a6ece938d0766d02c778ae26586cd",
+      "kind": "author",
+      "label": "T. Gopi Krishna"
+    },
+    {
+      "id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "kind": "topic",
+      "label": "retrieval_augmented_generation"
+    },
+    {
+      "id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "kind": "category",
+      "label": "cs.CL"
+    },
+    {
+      "id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "kind": "category",
+      "label": "cs.AI"
+    },
+    {
+      "id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "kind": "category",
+      "label": "cs.IR"
+    },
+    {
+      "id": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "kind": "category",
+      "label": "cs.LG"
+    },
+    {
+      "id": "concept:ac9fa2503ffea8a35ed642c34fc916018709359066d7956958eb96c8804de49c",
+      "kind": "concept",
+      "label": "literature"
+    },
+    {
+      "id": "concept:986a1b7135f4986150aa5fa0028feeaa66cdaf3ed6a00a355dd86e042f7fb494",
+      "kind": "concept",
+      "label": "primary"
+    },
+    {
+      "id": "concept:12f91de86587cc9e9493d784e0ba028085d92461725c6cbce97868d33240a03a",
+      "kind": "concept",
+      "label": "gpt-3 turbo"
+    },
+    {
+      "id": "concept:2aeca15f5bc942be38da027e48c861be0cf35ed6c076348c4ecb7b463236fc47",
+      "kind": "concept",
+      "label": "literature review"
+    },
+    {
+      "id": "concept:361b904b27614818f00b146a39f6841899d55468345f5e8c842b8cfa58f3bdd1",
+      "kind": "concept",
+      "label": "transformer"
+    },
+    {
+      "id": "concept:c3449cd99d19554da590a1d8a779f7c583577738f0bc8af1956d5f74bd51194a",
+      "kind": "concept",
+      "label": "turbo"
+    },
+    {
+      "id": "concept:22e15f613c5814a58cbed85e29ccb140163120a2078d81fdcc8e0ddadc18297a",
+      "kind": "concept",
+      "label": "techniques"
+    },
+    {
+      "id": "concept:b7a292cfae494a7862c3a37a0731e53a3212a3dd59e9e276e460a0a97f9fa83c",
+      "kind": "concept",
+      "label": "gpt-3"
+    },
+    {
+      "id": "author:250a630da5e05696f310fe7a69d16ba5a33ca584fd4934c0a33c261132c5f65c",
+      "kind": "author",
+      "label": "Ali Naseh"
+    },
+    {
+      "id": "author:d7c82232bce53aaa5fb2514dc08f678ba23011daacdb8f1c2e335f8023584190",
+      "kind": "author",
+      "label": "Yuefeng Peng"
+    },
+    {
+      "id": "author:bb396b6d3b5f4b4b4600ec9cc41e9589c6a5e0eb1081c62a6795ea9c1e006abd",
+      "kind": "author",
+      "label": "Anshuman Suri"
+    },
+    {
+      "id": "author:d7086f430e6b2231bc6725ad5a7d2a34d3988fac3b9c9b5e286ed856b655da3b",
+      "kind": "author",
+      "label": "Harsh Chaudhari"
+    },
+    {
+      "id": "author:6dbe5ec7ff9294a7d3721d4548c89501374a4398be17877456150ce09e5e025f",
+      "kind": "author",
+      "label": "Alina Oprea"
+    },
+    {
+      "id": "author:a6bdd8904aa98905c01bbb57ccffaf676aad60d59f336aced52feeb5d500e623",
+      "kind": "author",
+      "label": "Amir Houmansadr"
+    },
+    {
+      "id": "category:d6fe0357fc553c40357fd0812f52ec7a6ee344100188b5306021892831ce0c62",
+      "kind": "category",
+      "label": "cs.CR"
+    },
+    {
+      "id": "concept:925733dafd743699fa17409329abdb2728da89ba5736e44ad0fd4a67836e9f9c",
+      "kind": "concept",
+      "label": "inference"
+    },
+    {
+      "id": "concept:07193df400d460d8dea9e7bcd261e9e48cc82036e86003135c4db6f0e22b48fd",
+      "kind": "concept",
+      "label": "queries"
+    },
+    {
+      "id": "concept:fca30679635be3bbce1ca7d8a9ceb8f0daceaaa80e4cf645584db5ccc0dbf0b2",
+      "kind": "concept",
+      "label": "attack"
+    },
+    {
+      "id": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "kind": "concept",
+      "label": "rag"
+    },
+    {
+      "id": "concept:43cc23fa52b87b4cc1d02b5b114154151d6adddb17c9fddc06b027fa99e24008",
+      "kind": "concept",
+      "label": "document"
+    },
+    {
+      "id": "concept:1cdb2b49002ee1daa17984f610ef211ea4b3cb0d8fada753ef7e48126adbc71b",
+      "kind": "concept",
+      "label": "existing methods"
+    },
+    {
+      "id": "concept:f528212a496dc7a0e9a57c129b561aa4609364d70f886c09d668e00797521eb5",
+      "kind": "concept",
+      "label": "parameters"
+    },
+    {
+      "id": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "kind": "concept",
+      "label": "documents"
+    },
+    {
+      "id": "author:53ea8ed18ee78ed4765f76e884af55f85dfafd02c94bd2d60e000de81a65ec1f",
+      "kind": "author",
+      "label": "Mohammad Aghajani Asl"
+    },
+    {
+      "id": "author:19a76586d85a2e4f1e6abd9340685d1fcc188579a47e0e90c165c86ebb26ef97",
+      "kind": "author",
+      "label": "Majid Asgari-Bidhendi"
+    },
+    {
+      "id": "author:34dd51a648ca2764e4ce4703114004d4cd0a5e11b4715049f389d7219ad1ea42",
+      "kind": "author",
+      "label": "Behrooz Minaei-Bidgoli"
+    },
+    {
+      "id": "concept:6c1658ae2a0fc993d64fbc6e3f81ac706c20e226b7cc517f864092db0efc9664",
+      "kind": "concept",
+      "label": "iterative"
+    },
+    {
+      "id": "concept:1a53d443677f82ec797a8eefca253ada61c4e3ff5d9ca853cc111aa1126bef2d",
+      "kind": "concept",
+      "label": "refinement"
+    },
+    {
+      "id": "concept:11fb0b5a56e5d18c2f001a8c858fb424f68d0b1658acc820078467db9f39ecf5",
+      "kind": "concept",
+      "label": "gaps"
+    },
+    {
+      "id": "concept:4bc3f07393f7bc8e0d2b6a40b27695dcff105a082c93683ae5fc07e5af016be7",
+      "kind": "concept",
+      "label": "adaptive"
+    },
+    {
+      "id": "concept:d21f85ea38166303ce58e06134b5cc4a5c900c409ab2a500ff7c9225109a09bb",
+      "kind": "concept",
+      "label": "advanced"
+    },
+    {
+      "id": "concept:c501935a6b2b247d007e9860becbe4c13d6561af9fc8b73ba24c8b2a7a80cb22",
+      "kind": "concept",
+      "label": "cycle"
+    },
+    {
+      "id": "concept:3ce1d565060eb5f6f99ac7293a7e285d2187daebe81d593f8627049762094dbe",
+      "kind": "concept",
+      "label": "hotpotqa"
+    },
+    {
+      "id": "concept:4b63a9017b09f194f6c071411d4313fe30be077085a05e44da0b481e9c9c8c80",
+      "kind": "concept",
+      "label": "faithful"
+    },
+    {
+      "id": "author:28563d940a7bdf6bc7508cf46ed4c21ce9fefe26c8e90bc22b78b4dca38a8059",
+      "kind": "author",
+      "label": "Dean Wampler"
+    },
+    {
+      "id": "author:ef3b9462214fc2f4296d8db46619c798dd913f03df0f4c67487d55c200077d1f",
+      "kind": "author",
+      "label": "Dave Nielson"
+    },
+    {
+      "id": "author:7f82201bc20169fb7b54a27a825a9e926551e63e7b31c5eb84de428e63d3649b",
+      "kind": "author",
+      "label": "Alireza Seddighi"
+    },
+    {
+      "id": "concept:8c85b6639e62e10b8330a8b883004b43c119053d7d62b512a98c77eb069627a7",
+      "kind": "concept",
+      "label": "engineering"
+    },
+    {
+      "id": "concept:771c30f4e66c317f3d49417507f194eab7594e63b578b33e118de4a1ffdc0498",
+      "kind": "concept",
+      "label": "increasing"
+    },
+    {
+      "id": "concept:b8a98203ec9d769d748b532cd77e452e31270cff2369717171175462fb1c0770",
+      "kind": "concept",
+      "label": "academic"
+    },
+    {
+      "id": "concept:f796e2f28ae5811737ccb8233f34e09f8bb75d2511a135543d1ca37be0199a1d",
+      "kind": "concept",
+      "label": "trust"
+    },
+    {
+      "id": "concept:c97ace4c8fef2cee8fa0f3c9f52aab18dbd4f42438afe362ffb8f75ce4c04b84",
+      "kind": "concept",
+      "label": "review"
+    },
+    {
+      "id": "concept:e2aa269eb967a8853a258bfa2e4a85a440d62c54105c7d027ab5ccca9b18ed81",
+      "kind": "concept",
+      "label": "frameworks"
+    },
+    {
+      "id": "author:d4de408e809c7ed87e63f8e343bbba1eb82621746838082983ce41384c6d74b9",
+      "kind": "author",
+      "label": "Zahra Khalila"
+    },
+    {
+      "id": "author:084be13b24d2c5c2eff4e42c464c71d49d18b9d10170693c0816ab4e05c19b08",
+      "kind": "author",
+      "label": "Arbi Haza Nasution"
+    },
+    {
+      "id": "author:83be8cb487cb2c794508994f65e2a5dedc51a84ac0d81364aa93c42b11fe8afc",
+      "kind": "author",
+      "label": "Winda Monika"
+    },
+    {
+      "id": "author:bc1974cc15ff4d7ae19569825507c72e5bbcfc3d002d05df09166323d8eef0a9",
+      "kind": "author",
+      "label": "Aytug Onan"
+    },
+    {
+      "id": "author:055c76a0c581bd8be92188004e785427b809937773304769520c6b90916d2b07",
+      "kind": "author",
+      "label": "Yohei Murakami"
+    },
+    {
+      "id": "author:7fbae55c8148799261c380c0e3002c0a32a18ca281eaf78a02cf2ddd45fb51cf",
+      "kind": "author",
+      "label": "Yasir Bin Ismail Radi"
+    },
+    {
+      "id": "author:5f03ac6fce549aaa236108f8002e95fe2941f5294b0248672f3e29103f5cf0a6",
+      "kind": "author",
+      "label": "Noor Mohammad Osmani"
+    },
+    {
+      "id": "concept:8b77dce83f2d771c297ad37ea7c7f714e7e2b60cb81fc08f77b819b1003b296a",
+      "kind": "concept",
+      "label": "faithfulness"
+    },
+    {
+      "id": "concept:99045570dfa5b0e08dc3d541a6c9fbb41034d96ba1dabb0f85469b3b7ecf25fc",
+      "kind": "concept",
+      "label": "relevance"
+    },
+    {
+      "id": "concept:b51b2e10cafdb3c4a3a8f7bb0276785382d7100792eb086900af3a0f111971b6",
+      "kind": "concept",
+      "label": "domain-specific"
+    },
+    {
+      "id": "concept:39c2dffc56c4cb11863491526624a80f5709bb8e3fa34cba268d873167e0fd47",
+      "kind": "concept",
+      "label": "accurate contextually"
+    },
+    {
+      "id": "concept:bbfb937a0e97380f9dfce3d950252108784ec7feda954a031da2fc9b5e59595f",
+      "kind": "concept",
+      "label": "contextually"
+    },
+    {
+      "id": "concept:403cae7d3bfc59b2cd2eb593faaa1ddb0a149227522d1349ec47806439bea623",
+      "kind": "concept",
+      "label": "open-source"
+    },
+    {
+      "id": "concept:10cdb6d6fe701fe6c1bfd2b204da011607458ca96dd7abcd06692c993969f1a1",
+      "kind": "concept",
+      "label": "accurate"
+    },
+    {
+      "id": "concept:81db8ebbbbc69c6c6ad4a6aa92b76e0c08af547da236b9e2c9dbe1d8285a8130",
+      "kind": "concept",
+      "label": "small"
+    }
+  ],
+  "edges": [
+    {
+      "source": "paper:2411.18583",
+      "target": "author:0c672b8510df319256a56b94a7517c9e6ff546f0580c580e4742da7ddb162694",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "author:1691d1d4844477ca822afff4d8c4f57669b007368f26db591c42c04e3cc6addb",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "author:e27ec5c28335565183bae98442740b1da957bab65c9ae802cf049a101f32af0c",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "author:133a326dd66de797f5cc16ca0a446703fb5a6ece938d0766d02c778ae26586cd",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:ac9fa2503ffea8a35ed642c34fc916018709359066d7956958eb96c8804de49c",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.24798603994545415
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:986a1b7135f4986150aa5fa0028feeaa66cdaf3ed6a00a355dd86e042f7fb494",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.19007827053122203
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:12f91de86587cc9e9493d784e0ba028085d92461725c6cbce97868d33240a03a",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17797110543111766
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:2aeca15f5bc942be38da027e48c861be0cf35ed6c076348c4ecb7b463236fc47",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17797110543111766
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:361b904b27614818f00b146a39f6841899d55468345f5e8c842b8cfa58f3bdd1",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17797110543111766
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:c3449cd99d19554da590a1d8a779f7c583577738f0bc8af1956d5f74bd51194a",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17797110543111766
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:22e15f613c5814a58cbed85e29ccb140163120a2078d81fdcc8e0ddadc18297a",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1727936176116901
+    },
+    {
+      "source": "paper:2411.18583",
+      "target": "concept:b7a292cfae494a7862c3a37a0731e53a3212a3dd59e9e276e460a0a97f9fa83c",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.16858005859333605
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2502.00306",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2510.22344",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2601.05264",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2503.16581",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2502.01113",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2412.05838",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2603.09891",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2604.19899",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2411.08891",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2411.16133",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2607.01852",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2509.01030",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2505.04680",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2412.14457",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2406.13249",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2501.15470",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2305.06983",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2409.13707",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+      "target": "paper:2508.09460",
+      "relation": "HAS_TOPIC",
+      "weight": 0.3
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2502.00306",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2510.22344",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2503.16581",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2502.01113",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2607.01852",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2406.13249",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2305.06983",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2409.13707",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2403.09676",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2402.14679",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2405.11357",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2309.02144",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2407.01505",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2407.08029",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2311.04589",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2402.14800",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2512.06483",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2305.03715",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2604.14214",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+      "target": "paper:2509.16679",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2502.00306",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2510.22344",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2601.05264",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2503.16581",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2502.01113",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2412.05838",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2411.08891",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2607.01852",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2406.13249",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2409.13707",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2403.09676",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2309.02144",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2407.01505",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2311.04589",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2402.14800",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2512.06483",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+      "target": "paper:2604.14214",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2502.00306",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2510.22344",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2601.05264",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2502.01113",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2603.09891",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2604.19899",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2411.08891",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2411.16133",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2607.01852",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2509.01030",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2505.04680",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2412.14457",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2406.13249",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2501.15470",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2409.13707",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+      "target": "paper:2508.09460",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2502.00306",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2503.16581",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2411.16133",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2305.06983",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2309.02144",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2407.08029",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "category:11e1d3312524073bc25183e6028e4794e28e2c78e06725f2c690d6ad666a4896",
+      "target": "paper:2402.14800",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "concept:ac9fa2503ffea8a35ed642c34fc916018709359066d7956958eb96c8804de49c",
+      "target": "paper:2601.05264",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17122054227064734
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:250a630da5e05696f310fe7a69d16ba5a33ca584fd4934c0a33c261132c5f65c",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:d7c82232bce53aaa5fb2514dc08f678ba23011daacdb8f1c2e335f8023584190",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:bb396b6d3b5f4b4b4600ec9cc41e9589c6a5e0eb1081c62a6795ea9c1e006abd",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:d7086f430e6b2231bc6725ad5a7d2a34d3988fac3b9c9b5e286ed856b655da3b",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:6dbe5ec7ff9294a7d3721d4548c89501374a4398be17877456150ce09e5e025f",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "author:a6bdd8904aa98905c01bbb57ccffaf676aad60d59f336aced52feeb5d500e623",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "category:d6fe0357fc553c40357fd0812f52ec7a6ee344100188b5306021892831ce0c62",
+      "relation": "HAS_CATEGORY",
+      "weight": 0.2
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:925733dafd743699fa17409329abdb2728da89ba5736e44ad0fd4a67836e9f9c",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.2432293361049292
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:07193df400d460d8dea9e7bcd261e9e48cc82036e86003135c4db6f0e22b48fd",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.20585401765671138
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:fca30679635be3bbce1ca7d8a9ceb8f0daceaaa80e4cf645584db5ccc0dbf0b2",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.19864098205709038
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.17680739646736296
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:43cc23fa52b87b4cc1d02b5b114154151d6adddb17c9fddc06b027fa99e24008",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1723541058421039
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:1cdb2b49002ee1daa17984f610ef211ea4b3cb0d8fada753ef7e48126adbc71b",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1723541058421039
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:f528212a496dc7a0e9a57c129b561aa4609364d70f886c09d668e00797521eb5",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1723541058421039
+    },
+    {
+      "source": "paper:2502.00306",
+      "target": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1470357810190272
+    },
+    {
+      "source": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "target": "paper:2601.05264",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.19720410328689508
+    },
+    {
+      "source": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "target": "paper:2603.09891",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1702515713906508
+    },
+    {
+      "source": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "target": "paper:2604.19899",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.12989086109879316
+    },
+    {
+      "source": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+      "target": "paper:2411.08891",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15121174329908246
+    },
+    {
+      "source": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "target": "paper:2411.08891",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.14298811054619256
+    },
+    {
+      "source": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "target": "paper:2505.04680",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.18292230830904047
+    },
+    {
+      "source": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "target": "paper:2412.14457",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1414705214765415
+    },
+    {
+      "source": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+      "target": "paper:2406.13249",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.18167313656712797
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "author:53ea8ed18ee78ed4765f76e884af55f85dfafd02c94bd2d60e000de81a65ec1f",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "author:19a76586d85a2e4f1e6abd9340685d1fcc188579a47e0e90c165c86ebb26ef97",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "author:34dd51a648ca2764e4ce4703114004d4cd0a5e11b4715049f389d7219ad1ea42",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:6c1658ae2a0fc993d64fbc6e3f81ac706c20e226b7cc517f864092db0efc9664",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.21384972762011947
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:1a53d443677f82ec797a8eefca253ada61c4e3ff5d9ca853cc111aa1126bef2d",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.18966291892079812
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:11fb0b5a56e5d18c2f001a8c858fb424f68d0b1658acc820078467db9f39ecf5",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.18806886259467764
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:4bc3f07393f7bc8e0d2b6a40b27695dcff105a082c93683ae5fc07e5af016be7",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15920598993445342
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:d21f85ea38166303ce58e06134b5cc4a5c900c409ab2a500ff7c9225109a09bb",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15173277416353337
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:c501935a6b2b247d007e9860becbe4c13d6561af9fc8b73ba24c8b2a7a80cb22",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15173277416353337
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:3ce1d565060eb5f6f99ac7293a7e285d2187daebe81d593f8627049762094dbe",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15173277416353337
+    },
+    {
+      "source": "paper:2510.22344",
+      "target": "concept:4b63a9017b09f194f6c071411d4313fe30be077085a05e44da0b481e9c9c8c80",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.14206805161128877
+    },
+    {
+      "source": "concept:1a53d443677f82ec797a8eefca253ada61c4e3ff5d9ca853cc111aa1126bef2d",
+      "target": "paper:2508.09460",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1731444136231229
+    },
+    {
+      "source": "concept:c501935a6b2b247d007e9860becbe4c13d6561af9fc8b73ba24c8b2a7a80cb22",
+      "target": "paper:2508.09460",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.19522469601826756
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "author:28563d940a7bdf6bc7508cf46ed4c21ce9fefe26c8e90bc22b78b4dca38a8059",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "author:ef3b9462214fc2f4296d8db46619c798dd913f03df0f4c67487d55c200077d1f",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "author:7f82201bc20169fb7b54a27a825a9e926551e63e7b31c5eb84de428e63d3649b",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:8c85b6639e62e10b8330a8b883004b43c119053d7d62b512a98c77eb069627a7",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.20226156472468232
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:771c30f4e66c317f3d49417507f194eab7594e63b578b33e118de4a1ffdc0498",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.20226156472468232
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:b8a98203ec9d769d748b532cd77e452e31270cff2369717171175462fb1c0770",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1893783763903012
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:f796e2f28ae5811737ccb8233f34e09f8bb75d2511a135543d1ca37be0199a1d",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.1793853991683179
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:c97ace4c8fef2cee8fa0f3c9f52aab18dbd4f42438afe362ffb8f75ce4c04b84",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.16431725412633547
+    },
+    {
+      "source": "paper:2601.05264",
+      "target": "concept:e2aa269eb967a8853a258bfa2e4a85a440d62c54105c7d027ab5ccca9b18ed81",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15833735393626622
+    },
+    {
+      "source": "concept:b8a98203ec9d769d748b532cd77e452e31270cff2369717171175462fb1c0770",
+      "target": "paper:2607.01852",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.25699788773302434
+    },
+    {
+      "source": "concept:c97ace4c8fef2cee8fa0f3c9f52aab18dbd4f42438afe362ffb8f75ce4c04b84",
+      "target": "paper:2407.08029",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.2224077456258558
+    },
+    {
+      "source": "concept:c97ace4c8fef2cee8fa0f3c9f52aab18dbd4f42438afe362ffb8f75ce4c04b84",
+      "target": "paper:2509.16679",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.14737509882042954
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:d4de408e809c7ed87e63f8e343bbba1eb82621746838082983ce41384c6d74b9",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:084be13b24d2c5c2eff4e42c464c71d49d18b9d10170693c0816ab4e05c19b08",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:83be8cb487cb2c794508994f65e2a5dedc51a84ac0d81364aa93c42b11fe8afc",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:bc1974cc15ff4d7ae19569825507c72e5bbcfc3d002d05df09166323d8eef0a9",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:055c76a0c581bd8be92188004e785427b809937773304769520c6b90916d2b07",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:7fbae55c8148799261c380c0e3002c0a32a18ca281eaf78a02cf2ddd45fb51cf",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "author:5f03ac6fce549aaa236108f8002e95fe2941f5294b0248672f3e29103f5cf0a6",
+      "relation": "AUTHORED_BY",
+      "weight": 1.0
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:8b77dce83f2d771c297ad37ea7c7f714e7e2b60cb81fc08f77b819b1003b296a",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.20858655040179344
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:99045570dfa5b0e08dc3d541a6c9fbb41034d96ba1dabb0f85469b3b7ecf25fc",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.2007800743405262
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:b51b2e10cafdb3c4a3a8f7bb0276785382d7100792eb086900af3a0f111971b6",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.18499501700137927
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:39c2dffc56c4cb11863491526624a80f5709bb8e3fa34cba268d873167e0fd47",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.16828631549644665
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:bbfb937a0e97380f9dfce3d950252108784ec7feda954a031da2fc9b5e59595f",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.16828631549644665
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:403cae7d3bfc59b2cd2eb593faaa1ddb0a149227522d1349ec47806439bea623",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.15756720383728903
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:10cdb6d6fe701fe6c1bfd2b204da011607458ca96dd7abcd06692c993969f1a1",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.14245946448230265
+    },
+    {
+      "source": "paper:2503.16581",
+      "target": "concept:81db8ebbbbc69c6c6ad4a6aa92b76e0c08af547da236b9e2c9dbe1d8285a8130",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.14245946448230265
+    },
+    {
+      "source": "concept:99045570dfa5b0e08dc3d541a6c9fbb41034d96ba1dabb0f85469b3b7ecf25fc",
+      "target": "paper:2508.09460",
+      "relation": "MENTIONS_CONCEPT",
+      "weight": 0.16526361972117667
+    }
+  ],
+  "displayed_nodes": 100,
+  "displayed_edges": 161,
+  "total_nodes": 1151,
+  "total_edges": 1613,
+  "is_sample": true
+}

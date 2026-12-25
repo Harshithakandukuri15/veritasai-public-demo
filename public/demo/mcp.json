@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-25T11:08:43.398797+00:00",
+  "protocol_version": "2025-11-25",
+  "transport": "stdio",
+  "server_name": "VeritasAI",
+  "tools_discovered": 6,
+  "tools_executed": 6,
+  "tool_names": [
+    "corpus_statistics",
+    "knowledge_graph_summary",
+    "research_question",
+    "search_papers",
+    "system_health",
+    "verify_claim"
+  ],
+  "resources_discovered": 3,
+  "resources_read": 3,
+  "prompts_discovered": 1,
+  "prompts_executed": 1,
+  "invalid_requests_rejected": 2,
+  "tool_execution_seconds": {
+    "system_health": 0.008,
+    "corpus_statistics": 0.005,
+    "knowledge_graph_summary": 0.004,
+    "search_papers": 0.699,
+    "research_question": 0.041,
+    "verify_claim": 0.903
+  },
+  "real_protocol_test": true,
+  "paid_api_calls": 0,
+  "total_seconds": 21.019
+}

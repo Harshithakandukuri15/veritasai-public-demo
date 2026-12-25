@@ -1,0 +1,319 @@
+{
+  "request": {
+    "query": "Retrieval augmented generation",
+    "mode": "semantic",
+    "top_k": 10
+  },
+  "result": {
+    "query": "Retrieval augmented generation",
+    "mode": "semantic",
+    "requested_top_k": 10,
+    "returned_papers": 10,
+    "papers": [
+      {
+        "rank": 1,
+        "citation_id": "S1",
+        "paper_id": "2305.06983",
+        "chunk_id": "8d715a888b294f86ece19b4d17ae2789b0bbce2126fb3bb113dfc791a0c99790",
+        "title": "Active Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Qian Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "published": "2023-05-11T17:13:40Z",
+        "url": "http://arxiv.org/abs/2305.06983v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.7407642006874084,
+        "semantic_score": 0.7407642006874084,
+        "keyword_score": null
+      },
+      {
+        "rank": 2,
+        "citation_id": "S2",
+        "paper_id": "2406.13249",
+        "chunk_id": "98557e7baa42742b4f8ac7f223134447a454fcff3d16197eb172d4965b79f44b",
+        "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Fuda Ye",
+          "Shuangyin Li",
+          "Yongqi Zhang",
+          "Lei Chen"
+        ],
+        "published": "2024-06-19T06:19:48Z",
+        "url": "http://arxiv.org/abs/2406.13249v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.7269812822341919,
+        "semantic_score": 0.7269812822341919,
+        "keyword_score": null
+      },
+      {
+        "rank": 3,
+        "citation_id": "S3",
+        "paper_id": "2603.09891",
+        "chunk_id": "c91ba1918101fe00efc0ede2f6325851c6eb8575be41b0e2495afc7c344c97a4",
+        "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Shivani Upadhyay",
+          "Nandan Thakur",
+          "Ronak Pradeep",
+          "Nick Craswell",
+          "Daniel Campos",
+          "Jimmy Lin"
+        ],
+        "published": "2026-03-10T16:49:18Z",
+        "url": "http://arxiv.org/abs/2603.09891v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6625083684921265,
+        "semantic_score": 0.6625083684921265,
+        "keyword_score": null
+      },
+      {
+        "rank": 4,
+        "citation_id": "S4",
+        "paper_id": "2501.15470",
+        "chunk_id": "243c4ce631588ccffaf66c602e028c6f662ca60b1bdb26c55d2d883f179d4833",
+        "title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Xiaohan Yu",
+          "Zhihan Yang",
+          "Chong Chen"
+        ],
+        "published": "2025-01-26T10:16:42Z",
+        "url": "http://arxiv.org/abs/2501.15470v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.MA"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.654790997505188,
+        "semantic_score": 0.654790997505188,
+        "keyword_score": null
+      },
+      {
+        "rank": 5,
+        "citation_id": "S5",
+        "paper_id": "2411.08891",
+        "chunk_id": "37d535aed0e151a61cd4c321ca1562866b44081ec0c74c67a5d222f513dd8a51",
+        "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Chaeyun Jang",
+          "Deukhwan Cho",
+          "Seanie Lee",
+          "Hyungi Lee",
+          "Juho Lee"
+        ],
+        "published": "2024-10-28T06:41:05Z",
+        "url": "http://arxiv.org/abs/2411.08891v5",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6471616625785828,
+        "semantic_score": 0.6471616625785828,
+        "keyword_score": null
+      },
+      {
+        "rank": 6,
+        "citation_id": "S6",
+        "paper_id": "2505.04680",
+        "chunk_id": "89ece1915e63d4ccfc11cfed9d2cf645a83fb8b0a62efb71c82959fab419b342",
+        "title": "Retrieval Augmented Generation Evaluation for Health Documents",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Mario Ceresa",
+          "Lorenzo Bertolini",
+          "Valentin Comte",
+          "Nicholas Spadaro",
+          "Barbara Raffael",
+          "Brigitte Toussaint",
+          "Sergio Consoli",
+          "Amalia Muñoz Piñeiro",
+          "Alex Patak",
+          "Maddalena Querci",
+          "Tobias Wiesenthal"
+        ],
+        "published": "2025-05-07T16:12:53Z",
+        "url": "http://arxiv.org/abs/2505.04680v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.63399338722229,
+        "semantic_score": 0.63399338722229,
+        "keyword_score": null
+      },
+      {
+        "rank": 7,
+        "citation_id": "S7",
+        "paper_id": "2409.13707",
+        "chunk_id": "9b8073737b241de075a23e0c3c6f9140b82f12c2b10952f25ee007ce880e78c1",
+        "title": "Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Paulina Toro Isaza",
+          "Michael Nidd",
+          "Noah Zheutlin",
+          "Jae-wook Ahn",
+          "Chidansh Amitkumar Bhatt",
+          "Yu Deng",
+          "Ruchi Mahindru",
+          "Martin Franz",
+          "Hans Florian",
+          "Salim Roukos"
+        ],
+        "published": "2024-09-06T13:06:29Z",
+        "url": "http://arxiv.org/abs/2409.13707v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6255782246589661,
+        "semantic_score": 0.6255782246589661,
+        "keyword_score": null
+      },
+      {
+        "rank": 8,
+        "citation_id": "S8",
+        "paper_id": "2411.16133",
+        "chunk_id": "c6aacc8005be066f200440682d222f183515d655a2fcef2d494c161cf77cdbbc",
+        "title": "Context Awareness Gate For Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Mohammad Hassan Heydari",
+          "Arshia Hemmat",
+          "Erfan Naman",
+          "Afsaneh Fatemi"
+        ],
+        "published": "2024-11-25T06:48:38Z",
+        "url": "http://arxiv.org/abs/2411.16133v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6189190149307251,
+        "semantic_score": 0.6189190149307251,
+        "keyword_score": null
+      },
+      {
+        "rank": 9,
+        "citation_id": "S9",
+        "paper_id": "2502.01113",
+        "chunk_id": "1b8db15242246ce1ffe9e14d6f6bca72b95d4614ab6fe779144aee8092f18b81",
+        "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Linhao Luo",
+          "Zicheng Zhao",
+          "Gholamreza Haffari",
+          "Dinh Phung",
+          "Chen Gong",
+          "Shirui Pan"
+        ],
+        "published": "2025-02-03T07:04:29Z",
+        "url": "http://arxiv.org/abs/2502.01113v3",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.60543292760849,
+        "semantic_score": 0.60543292760849,
+        "keyword_score": null
+      },
+      {
+        "rank": 10,
+        "citation_id": "S10",
+        "paper_id": "2607.01852",
+        "chunk_id": "f11b5e4b0a1a1cafc52205bba7c23c77dd9c1bbed536641617756078aa36b2f8",
+        "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Valentin J. J. Kreileder",
+          "Johannes Reisinger",
+          "Andreas Fischer"
+        ],
+        "published": "2026-07-02T08:12:35Z",
+        "url": "http://arxiv.org/abs/2607.01852v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6038457155227661,
+        "semantic_score": 0.6038457155227661,
+        "keyword_score": null
+      }
+    ],
+    "evidence_scope": "abstract"
+  }
+}

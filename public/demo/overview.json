@@ -1,0 +1,522 @@
+{
+  "system": "VeritasAI",
+  "monitoring": {
+    "status": "PASS",
+    "generated_at": "2026-12-25T11:12:13.515488+00:00",
+    "run_id": "2fd2be60fc3f4870a7d10e15b70c2c84",
+    "benchmark_repetitions": 3,
+    "unique_research_questions": 5,
+    "unique_claims": 5,
+    "research_executions": 15,
+    "verification_executions": 15,
+    "total_citations_evaluated": 72,
+    "valid_citations": 72,
+    "citation_integrity_percent": 100.0,
+    "total_excerpts_evaluated": 150,
+    "grounded_excerpts": 150,
+    "excerpt_grounding_percent": 100.0,
+    "operational_monitoring": {
+      "total_operations": 32,
+      "successful_operations": 32,
+      "failed_operations": 0,
+      "success_rate_percent": 100.0,
+      "status_distribution": {
+        "SUCCESS": 32
+      },
+      "latency": {
+        "samples": 32,
+        "minimum_ms": 36.5312,
+        "maximum_ms": 14884.9117,
+        "mean_ms": 905.2065,
+        "median_ms": 705.7172,
+        "p95_ms": 1257.0498,
+        "standard_deviation_ms": 2546.2619
+      }
+    },
+    "performance_by_operation": {
+      "claim_verification": {
+        "total_operations": 15,
+        "successful_operations": 15,
+        "failed_operations": 0,
+        "success_rate_percent": 100.0,
+        "status_distribution": {
+          "SUCCESS": 15
+        },
+        "latency": {
+          "samples": 15,
+          "minimum_ms": 700.9748,
+          "maximum_ms": 868.4797,
+          "mean_ms": 776.9265,
+          "median_ms": 777.5953,
+          "p95_ms": 852.2587,
+          "standard_deviation_ms": 48.8391
+        }
+      },
+      "research_engine_startup": {
+        "total_operations": 1,
+        "successful_operations": 1,
+        "failed_operations": 0,
+        "success_rate_percent": 100.0,
+        "status_distribution": {
+          "SUCCESS": 1
+        },
+        "latency": {
+          "samples": 1,
+          "minimum_ms": 14884.9117,
+          "maximum_ms": 14884.9117,
+          "mean_ms": 14884.9117,
+          "median_ms": 14884.9117,
+          "p95_ms": 14884.9117,
+          "standard_deviation_ms": 0.0
+        }
+      },
+      "research_workflow": {
+        "total_operations": 15,
+        "successful_operations": 15,
+        "failed_operations": 0,
+        "success_rate_percent": 100.0,
+        "status_distribution": {
+          "SUCCESS": 15
+        },
+        "latency": {
+          "samples": 15,
+          "minimum_ms": 36.5312,
+          "maximum_ms": 134.8516,
+          "mean_ms": 46.3885,
+          "median_ms": 39.6544,
+          "p95_ms": 74.7136,
+          "standard_deviation_ms": 23.8762
+        }
+      },
+      "verification_engine_startup": {
+        "total_operations": 1,
+        "successful_operations": 1,
+        "failed_operations": 0,
+        "success_rate_percent": 100.0,
+        "status_distribution": {
+          "SUCCESS": 1
+        },
+        "latency": {
+          "samples": 1,
+          "minimum_ms": 1731.9689,
+          "maximum_ms": 1731.9689,
+          "mean_ms": 1731.9689,
+          "median_ms": 1731.9689,
+          "p95_ms": 1731.9689,
+          "standard_deviation_ms": 0.0
+        }
+      }
+    },
+    "controlled_failures_detected": 1,
+    "trace_events": 33,
+    "unique_trace_ids": 33,
+    "maximum_observed_process_memory_mb": 1364.3594,
+    "previous_phase_reports_verified": 7,
+    "paid_api_calls": 0,
+    "total_seconds": 29.001,
+    "limitations": [
+      "Local single-process benchmark.",
+      "Repeated queries are not independent test samples.",
+      "P95 is descriptive for a small sample.",
+      "Memory is sampled RSS, not continuous peak memory.",
+      "CPU time is process-wide.",
+      "Claim verification uses paired-question evidence.",
+      "No production service availability measurement.",
+      "No scientific truth guarantee."
+    ]
+  },
+  "evaluation": {
+    "retrieval": {
+      "evaluation_queries": 10,
+      "evaluated_searches": 30,
+      "evaluation_type": "topic_label_proxy",
+      "comparisons": {
+        "keyword": {
+          "precision_at_k": 0.62,
+          "recall_at_k": 0.155,
+          "mrr": 0.8,
+          "ndcg_at_k": 0.6431,
+          "median_latency_ms": 1.193,
+          "mean_latency_ms": 1.266
+        },
+        "semantic": {
+          "precision_at_k": 0.92,
+          "recall_at_k": 0.23,
+          "mrr": 0.9333,
+          "ndcg_at_k": 0.9146,
+          "median_latency_ms": 13.864,
+          "mean_latency_ms": 14.018
+        },
+        "hybrid": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 14.563,
+          "mean_latency_ms": 14.614
+        }
+      }
+    },
+    "graph_retrieval": {
+      "evaluation_queries": 10,
+      "evaluation_type": "topic_label_proxy",
+      "comparisons": {
+        "hybrid": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 14.328
+        },
+        "graphrag": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 33.003
+        }
+      }
+    },
+    "verification": {
+      "model": "cross-encoder/nli-deberta-v3-small",
+      "controlled_examples": 12,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "claims_assessed": 10,
+      "verdict_distribution": {
+        "INSUFFICIENT_EVIDENCE": 6,
+        "CONTRADICTORY_EVIDENCE": 4
+      }
+    },
+    "mcp": {
+      "protocol_version": "2025-11-25",
+      "tools_executed": 6,
+      "resources_read": 3,
+      "total_seconds": 21.019,
+      "tool_execution_seconds": {
+        "system_health": 0.008,
+        "corpus_statistics": 0.005,
+        "knowledge_graph_summary": 0.004,
+        "search_papers": 0.699,
+        "research_question": 0.041,
+        "verify_claim": 0.903
+      }
+    },
+    "limitations": [
+      "Retrieval relevance uses topic-label proxies.",
+      "NLI evaluation uses a small controlled dataset.",
+      "Citation integrity does not prove factual truth.",
+      "MCP measurements come from one integration run."
+    ]
+  },
+  "phase_reports": {
+    "ingestion": {
+      "status": "PASS",
+      "source": "arxiv",
+      "collected_at": "2026-12-25T10:35:00.287030+00:00",
+      "requested_papers": 100,
+      "valid_before_deduplication": 100,
+      "unique_papers": 100,
+      "duplicates_removed": 0,
+      "rejected_records": 0,
+      "topic_results": {
+        "retrieval_augmented_generation": {
+          "requested": 20,
+          "valid": 20,
+          "rejected": 0
+        },
+        "large_language_models": {
+          "requested": 20,
+          "valid": 20,
+          "rejected": 0
+        },
+        "ai_agents": {
+          "requested": 20,
+          "valid": 20,
+          "rejected": 0
+        },
+        "knowledge_graphs": {
+          "requested": 20,
+          "valid": 20,
+          "rejected": 0
+        },
+        "evidence_verification": {
+          "requested": 20,
+          "valid": 20,
+          "rejected": 0
+        }
+      },
+      "topic_coverage": {
+        "retrieval_augmented_generation": 20,
+        "large_language_models": 20,
+        "ai_agents": 20,
+        "knowledge_graphs": 20,
+        "evidence_verification": 20
+      },
+      "category_distribution": {
+        "cs.CL": 75,
+        "cs.AI": 61,
+        "cs.LG": 24,
+        "cs.IR": 18,
+        "cs.CV": 7,
+        "cs.CY": 3,
+        "cs.CR": 2,
+        "cs.MA": 2,
+        "stat.ML": 2,
+        "math.PR": 1,
+        "cs.NE": 1,
+        "cs.GT": 1,
+        "cs.LO": 1,
+        "cs.DB": 1,
+        "astro-ph.IM": 1,
+        "cs.DL": 1,
+        "q-fin.GN": 1,
+        "cs.SE": 1,
+        "q-fin.CP": 1
+      },
+      "unique_authors": 500,
+      "average_abstract_words": 169.35,
+      "elapsed_seconds": 18.637,
+      "scope": "Metadata and abstracts only",
+      "limitations": [
+        "arXiv preprints may not be peer reviewed.",
+        "Search results are not exhaustive.",
+        "Abstracts cannot establish full-paper evidence.",
+        "Paper counts depend on API results."
+      ]
+    },
+    "embeddings": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T10:41:08.275573+00:00",
+      "scientific_papers": 100,
+      "document_chunks": 202,
+      "unique_chunk_ids": 202,
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_dimensions": 384,
+      "vectors_generated": 202,
+      "embedding_dtype": "float32",
+      "embedding_file_bytes": 310400,
+      "all_vectors_finite": true,
+      "all_vectors_normalized": true,
+      "paper_coverage_percent": 100.0,
+      "chunks_exceeding_model_token_limit": 0,
+      "maximum_input_tokens": 251,
+      "average_chunk_words": 96.46,
+      "embedding_seconds": 9.164,
+      "chunks_per_second": 22.04,
+      "semantic_queries_tested": 5,
+      "topic_distribution": {
+        "retrieval_augmented_generation": 41,
+        "large_language_models": 38,
+        "ai_agents": 42,
+        "knowledge_graphs": 39,
+        "evidence_verification": 42
+      },
+      "total_seconds": 39.549,
+      "limitations": [
+        "Evidence is limited to abstracts.",
+        "Similarity scores are not probabilities.",
+        "Long inputs may be truncated by the model.",
+        "Example retrieval queries are smoke tests, not accuracy evaluation.",
+        "The vector index uses exact local cosine search."
+      ]
+    },
+    "retrieval": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T10:43:32.224758+00:00",
+      "indexed_chunks": 202,
+      "indexed_papers": 100,
+      "evaluation_queries": 10,
+      "retrieval_modes": 3,
+      "evaluated_searches": 30,
+      "evaluation_k": 5,
+      "evaluation_type": "topic_label_proxy",
+      "comparisons": {
+        "keyword": {
+          "precision_at_k": 0.62,
+          "recall_at_k": 0.155,
+          "mrr": 0.8,
+          "ndcg_at_k": 0.6431,
+          "median_latency_ms": 1.193,
+          "mean_latency_ms": 1.266
+        },
+        "semantic": {
+          "precision_at_k": 0.92,
+          "recall_at_k": 0.23,
+          "mrr": 0.9333,
+          "ndcg_at_k": 0.9146,
+          "median_latency_ms": 13.864,
+          "mean_latency_ms": 14.018
+        },
+        "hybrid": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 14.563,
+          "mean_latency_ms": 14.614
+        }
+      },
+      "index_integrity_verified": true,
+      "unique_paper_retrieval_verified": true,
+      "metadata_filtering_verified": true,
+      "empty_result_handling_verified": true,
+      "total_seconds": 20.853,
+      "limitations": [
+        "Topic labels are weak relevance proxies.",
+        "Labels originate from ingestion queries.",
+        "No independent expert relevance judgments.",
+        "Metrics do not establish factual accuracy.",
+        "Evidence is limited to abstracts.",
+        "Latency excludes initial model loading.",
+        "Hybrid retrieval is not guaranteed to outperform either baseline."
+      ]
+    },
+    "knowledge_graph": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T10:46:48.301327+00:00",
+      "scientific_papers": 100,
+      "graph_statistics": {
+        "nodes": 1151,
+        "edges": 1613,
+        "node_types": {
+          "paper": 100,
+          "author": 500,
+          "topic": 5,
+          "category": 19,
+          "concept": 527
+        },
+        "relationship_types": {
+          "AUTHORED_BY": 509,
+          "HAS_TOPIC": 100,
+          "HAS_CATEGORY": 204,
+          "MENTIONS_CONCEPT": 800
+        },
+        "connected_components": 1,
+        "largest_component_nodes": 1151,
+        "isolated_nodes": 0,
+        "density": 0.002437200166207079
+      },
+      "concept_assignments": 800,
+      "evaluation_queries": 10,
+      "evaluated_searches": 20,
+      "evaluation_type": "topic_label_proxy",
+      "comparisons": {
+        "hybrid": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 14.328
+        },
+        "graphrag": {
+          "precision_at_k": 0.84,
+          "recall_at_k": 0.21,
+          "mrr": 0.875,
+          "ndcg_at_k": 0.8248,
+          "median_latency_ms": 33.003
+        }
+      },
+      "json_roundtrip_verified": true,
+      "graphml_structure_verified": true,
+      "citation_integrity_verified": true,
+      "demo_graph_nodes": 57,
+      "demo_graph_edges": 60,
+      "demo_non_seed_papers": 0,
+      "total_seconds": 11.504,
+      "limitations": [
+        "Graph relationships represent metadata and concept associations.",
+        "Shared concepts do not establish causal or factual relationships.",
+        "Author names are not identity-disambiguated.",
+        "Concept extraction uses TF-IDF rather than verified entity linking.",
+        "Graph retrieval uses abstract-level evidence.",
+        "Topic labels are weak relevance proxies.",
+        "GraphRAG is graph-augmented retrieval, not Microsoft GraphRAG.",
+        "LLM answer generation is not implemented in this phase."
+      ]
+    },
+    "agents": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T10:49:15.466521+00:00",
+      "orchestration_framework": "LangGraph",
+      "specialized_agents": 6,
+      "research_questions": 5,
+      "completed_research_runs": 5,
+      "sufficient_evidence_runs": 5,
+      "limited_evidence_runs": 0,
+      "agent_executions": 30,
+      "retrieval_retries": 0,
+      "citations_generated": 23,
+      "unique_cited_papers": 23,
+      "validation_checks": 30,
+      "all_validation_checks_passed": true,
+      "llm_enabled": false,
+      "synthesis_mode": "extractive",
+      "paid_api_calls": 0,
+      "total_seconds": 10.722,
+      "limitations": [
+        "Agents are deterministic specialized workflow nodes.",
+        "No generative LLM is used.",
+        "Evidence sufficiency uses a lexical heuristic.",
+        "Citation validation does not establish factual truth.",
+        "The evidence corpus contains abstracts only."
+      ]
+    },
+    "verification": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T10:52:07.092023+00:00",
+      "verification_model": "cross-encoder/nli-deberta-v3-small",
+      "research_workflows": 5,
+      "claims_assessed": 10,
+      "evidence_pairs_evaluated": 50,
+      "unique_papers_assessed": 24,
+      "verdict_distribution": {
+        "INSUFFICIENT_EVIDENCE": 6,
+        "CONTRADICTORY_EVIDENCE": 4
+      },
+      "conflicting_claims": 0,
+      "controlled_evaluation_examples": 12,
+      "controlled_evaluation_accuracy": 1.0,
+      "controlled_evaluation_macro_f1": 1.0,
+      "citation_provenance_verified": true,
+      "probability_integrity_verified": true,
+      "uncertainty_range_verified": true,
+      "scientific_truth_established": false,
+      "paid_api_calls": 0,
+      "total_seconds": 51.242
+    },
+    "mcp": {
+      "status": "PASS",
+      "generated_at": "2026-12-25T11:08:43.398797+00:00",
+      "protocol_version": "2025-11-25",
+      "transport": "stdio",
+      "server_name": "VeritasAI",
+      "tools_discovered": 6,
+      "tools_executed": 6,
+      "tool_names": [
+        "corpus_statistics",
+        "knowledge_graph_summary",
+        "research_question",
+        "search_papers",
+        "system_health",
+        "verify_claim"
+      ],
+      "resources_discovered": 3,
+      "resources_read": 3,
+      "prompts_discovered": 1,
+      "prompts_executed": 1,
+      "invalid_requests_rejected": 2,
+      "tool_execution_seconds": {
+        "system_health": 0.008,
+        "corpus_statistics": 0.005,
+        "knowledge_graph_summary": 0.004,
+        "search_papers": 0.699,
+        "research_question": 0.041,
+        "verify_claim": 0.903
+      },
+      "real_protocol_test": true,
+      "paid_api_calls": 0,
+      "total_seconds": 21.019
+    }
+  }
+}

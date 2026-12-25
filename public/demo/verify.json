@@ -1,0 +1,118 @@
+{
+  "request": {
+    "claim": "Retrieval augmented generation can improve factual accuracy."
+  },
+  "result": {
+    "claim": "Retrieval augmented generation can improve factual accuracy.",
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "summary": {
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "unique_sources": 5,
+      "supporting_sources": 1,
+      "contradicting_sources": 0,
+      "neutral_sources": 2,
+      "uncertain_sources": 2,
+      "mean_model_entropy": 0.29517552933302416,
+      "conflicting_evidence_detected": false,
+      "independent_source_count_verified": false,
+      "scientific_truth_established": false
+    },
+    "evidence": [
+      {
+        "citation_id": "S1",
+        "paper_id": "2411.08891",
+        "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+        "url": "http://arxiv.org/abs/2411.08891v5",
+        "evidence_text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "evidence_scope": "abstract",
+        "classification": "UNCERTAIN",
+        "predicted_label": "neutral",
+        "model_score": 0.7277540695612981,
+        "uncertainty_entropy": 0.5558165510710804,
+        "probabilities": {
+          "contradiction": 0.005052053642278459,
+          "entailment": 0.26719387679642354,
+          "neutral": 0.7277540695612981
+        }
+      },
+      {
+        "citation_id": "S2",
+        "paper_id": "2603.09891",
+        "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+        "url": "http://arxiv.org/abs/2603.09891v1",
+        "evidence_text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "evidence_scope": "abstract",
+        "classification": "NEUTRAL",
+        "predicted_label": "neutral",
+        "model_score": 0.9962202391379831,
+        "uncertainty_entropy": 0.02481369398244202,
+        "probabilities": {
+          "contradiction": 0.001257452504081999,
+          "entailment": 0.0025223083579348237,
+          "neutral": 0.9962202391379831
+        }
+      },
+      {
+        "citation_id": "S3",
+        "paper_id": "2406.16167",
+        "title": "FS-RAG: A Frame Semantics Based Approach for Improved Factual Accuracy in Large Language Models",
+        "url": "http://arxiv.org/abs/2406.16167v1",
+        "evidence_text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "evidence_scope": "abstract",
+        "classification": "NEUTRAL",
+        "predicted_label": "neutral",
+        "model_score": 0.98053449262523,
+        "uncertainty_entropy": 0.0988166347100297,
+        "probabilities": {
+          "contradiction": 0.006823740032591832,
+          "entailment": 0.012641767342178074,
+          "neutral": 0.98053449262523
+        }
+      },
+      {
+        "citation_id": "S4",
+        "paper_id": "2305.06983",
+        "title": "Active Retrieval Augmented Generation",
+        "url": "http://arxiv.org/abs/2305.06983v2",
+        "evidence_text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "evidence_scope": "abstract",
+        "classification": "UNCERTAIN",
+        "predicted_label": "entailment",
+        "model_score": 0.612526644451369,
+        "uncertainty_entropy": 0.61875291647059,
+        "probabilities": {
+          "contradiction": 0.0019312851025557343,
+          "entailment": 0.612526644451369,
+          "neutral": 0.3855420704460753
+        }
+      },
+      {
+        "citation_id": "S5",
+        "paper_id": "2505.04680",
+        "title": "Retrieval Augmented Generation Evaluation for Health Documents",
+        "url": "http://arxiv.org/abs/2505.04680v1",
+        "evidence_text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "evidence_scope": "abstract",
+        "classification": "SUPPORTS",
+        "predicted_label": "entailment",
+        "model_score": 0.9515666295325608,
+        "uncertainty_entropy": 0.17767785043097847,
+        "probabilities": {
+          "contradiction": 0.0002046135390738169,
+          "entailment": 0.9515666295325608,
+          "neutral": 0.04822875692836543
+        }
+      }
+    ],
+    "execution_seconds": 0.916,
+    "limitations": [
+      "NLI predictions are model estimates.",
+      "Model probabilities are not calibrated truth probabilities.",
+      "Entropy measures model-output uncertainty only.",
+      "Scientific evidence is limited to abstracts.",
+      "Retrieved papers may not be independent.",
+      "The model may truncate long input pairs.",
+      "Contradiction predictions require human scientific review."
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "request": {
+    "query": "Retrieval augmented generation",
+    "mode": "keyword",
+    "top_k": 3
+  },
+  "result": {
+    "query": "Retrieval augmented generation",
+    "mode": "keyword",
+    "requested_top_k": 3,
+    "returned_papers": 3,
+    "papers": [
+      {
+        "rank": 1,
+        "citation_id": "S1",
+        "paper_id": "2305.06983",
+        "chunk_id": "8d715a888b294f86ece19b4d17ae2789b0bbce2126fb3bb113dfc791a0c99790",
+        "title": "Active Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Qian Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "published": "2023-05-11T17:13:40Z",
+        "url": "http://arxiv.org/abs/2305.06983v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "keyword",
+        "score": 4.874640709130071,
+        "semantic_score": null,
+        "keyword_score": 4.874640709130071
+      },
+      {
+        "rank": 2,
+        "citation_id": "S2",
+        "paper_id": "2406.13249",
+        "chunk_id": "98557e7baa42742b4f8ac7f223134447a454fcff3d16197eb172d4965b79f44b",
+        "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Fuda Ye",
+          "Shuangyin Li",
+          "Yongqi Zhang",
+          "Lei Chen"
+        ],
+        "published": "2024-06-19T06:19:48Z",
+        "url": "http://arxiv.org/abs/2406.13249v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "keyword",
+        "score": 4.770152706535573,
+        "semantic_score": null,
+        "keyword_score": 4.770152706535573
+      },
+      {
+        "rank": 3,
+        "citation_id": "S3",
+        "paper_id": "2603.09891",
+        "chunk_id": "c91ba1918101fe00efc0ede2f6325851c6eb8575be41b0e2495afc7c344c97a4",
+        "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Shivani Upadhyay",
+          "Nandan Thakur",
+          "Ronak Pradeep",
+          "Nick Craswell",
+          "Daniel Campos",
+          "Jimmy Lin"
+        ],
+        "published": "2026-03-10T16:49:18Z",
+        "url": "http://arxiv.org/abs/2603.09891v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "keyword",
+        "score": 4.70912711928948,
+        "semantic_score": null,
+        "keyword_score": 4.70912711928948
+      }
+    ],
+    "evidence_scope": "abstract"
+  }
+}

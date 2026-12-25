@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-12-25T11:12:13.515488+00:00",
+  "run_id": "2fd2be60fc3f4870a7d10e15b70c2c84",
+  "benchmark_repetitions": 3,
+  "unique_research_questions": 5,
+  "unique_claims": 5,
+  "research_executions": 15,
+  "verification_executions": 15,
+  "total_citations_evaluated": 72,
+  "valid_citations": 72,
+  "citation_integrity_percent": 100.0,
+  "total_excerpts_evaluated": 150,
+  "grounded_excerpts": 150,
+  "excerpt_grounding_percent": 100.0,
+  "operational_monitoring": {
+    "total_operations": 32,
+    "successful_operations": 32,
+    "failed_operations": 0,
+    "success_rate_percent": 100.0,
+    "status_distribution": {
+      "SUCCESS": 32
+    },
+    "latency": {
+      "samples": 32,
+      "minimum_ms": 36.5312,
+      "maximum_ms": 14884.9117,
+      "mean_ms": 905.2065,
+      "median_ms": 705.7172,
+      "p95_ms": 1257.0498,
+      "standard_deviation_ms": 2546.2619
+    }
+  },
+  "performance_by_operation": {
+    "claim_verification": {
+      "total_operations": 15,
+      "successful_operations": 15,
+      "failed_operations": 0,
+      "success_rate_percent": 100.0,
+      "status_distribution": {
+        "SUCCESS": 15
+      },
+      "latency": {
+        "samples": 15,
+        "minimum_ms": 700.9748,
+        "maximum_ms": 868.4797,
+        "mean_ms": 776.9265,
+        "median_ms": 777.5953,
+        "p95_ms": 852.2587,
+        "standard_deviation_ms": 48.8391
+      }
+    },
+    "research_engine_startup": {
+      "total_operations": 1,
+      "successful_operations": 1,
+      "failed_operations": 0,
+      "success_rate_percent": 100.0,
+      "status_distribution": {
+        "SUCCESS": 1
+      },
+      "latency": {
+        "samples": 1,
+        "minimum_ms": 14884.9117,
+        "maximum_ms": 14884.9117,
+        "mean_ms": 14884.9117,
+        "median_ms": 14884.9117,
+        "p95_ms": 14884.9117,
+        "standard_deviation_ms": 0.0
+      }
+    },
+    "research_workflow": {
+      "total_operations": 15,
+      "successful_operations": 15,
+      "failed_operations": 0,
+      "success_rate_percent": 100.0,
+      "status_distribution": {
+        "SUCCESS": 15
+      },
+      "latency": {
+        "samples": 15,
+        "minimum_ms": 36.5312,
+        "maximum_ms": 134.8516,
+        "mean_ms": 46.3885,
+        "median_ms": 39.6544,
+        "p95_ms": 74.7136,
+        "standard_deviation_ms": 23.8762
+      }
+    },
+    "verification_engine_startup": {
+      "total_operations": 1,
+      "successful_operations": 1,
+      "failed_operations": 0,
+      "success_rate_percent": 100.0,
+      "status_distribution": {
+        "SUCCESS": 1
+      },
+      "latency": {
+        "samples": 1,
+        "minimum_ms": 1731.9689,
+        "maximum_ms": 1731.9689,
+        "mean_ms": 1731.9689,
+        "median_ms": 1731.9689,
+        "p95_ms": 1731.9689,
+        "standard_deviation_ms": 0.0
+      }
+    }
+  },
+  "controlled_failures_detected": 1,
+  "trace_events": 33,
+  "unique_trace_ids": 33,
+  "maximum_observed_process_memory_mb": 1364.3594,
+  "previous_phase_reports_verified": 7,
+  "paid_api_calls": 0,
+  "total_seconds": 29.001,
+  "limitations": [
+    "Local single-process benchmark.",
+    "Repeated queries are not independent test samples.",
+    "P95 is descriptive for a small sample.",
+    "Memory is sampled RSS, not continuous peak memory.",
+    "CPU time is process-wide.",
+    "Claim verification uses paired-question evidence.",
+    "No production service availability measurement.",
+    "No scientific truth guarantee."
+  ]
+}

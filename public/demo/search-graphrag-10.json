@@ -1,0 +1,1471 @@
+{
+  "request": {
+    "query": "Retrieval augmented generation",
+    "mode": "graphrag",
+    "top_k": 10
+  },
+  "result": {
+    "query": "Retrieval augmented generation",
+    "mode": "graphrag",
+    "requested_top_k": 10,
+    "returned_papers": 10,
+    "papers": [
+      {
+        "rank": 1,
+        "citation_id": "S1",
+        "paper_id": "2305.06983",
+        "chunk_id": "8d715a888b294f86ece19b4d17ae2789b0bbce2126fb3bb113dfc791a0c99790",
+        "title": "Active Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Qian Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "published": "2023-05-11T17:13:40Z",
+        "url": "http://arxiv.org/abs/2305.06983v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 1.0,
+        "semantic_score": 0.7407642006874084,
+        "keyword_score": 4.874640709130071,
+        "graph_score": 1.0,
+        "normalized_retrieval_score": 1.0,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:0149895b4afa2bfb28b920fed4a22181e80db9c3ea5832143889af89176c3ca1",
+                "kind": "concept",
+                "label": "augmented"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "concept:e661f4c935e8a5a83349afb5e347695c2e972e967b50efcd618f93b0b7b4c24b",
+                "kind": "concept",
+                "label": "generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2607.01852",
+            "related_title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "citation_id": "S2",
+        "paper_id": "2406.13249",
+        "chunk_id": "98557e7baa42742b4f8ac7f223134447a454fcff3d16197eb172d4965b79f44b",
+        "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Fuda Ye",
+          "Shuangyin Li",
+          "Yongqi Zhang",
+          "Lei Chen"
+        ],
+        "published": "2024-06-19T06:19:48Z",
+        "url": "http://arxiv.org/abs/2406.13249v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.7919139495610881,
+        "semantic_score": 0.7269812822341919,
+        "keyword_score": 4.770152706535573,
+        "graph_score": 0.4354223443680858,
+        "normalized_retrieval_score": 0.9838709677419354,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+                "kind": "concept",
+                "label": "documents"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2607.01852",
+            "related_title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "citation_id": "S3",
+        "paper_id": "2603.09891",
+        "chunk_id": "c91ba1918101fe00efc0ede2f6325851c6eb8575be41b0e2495afc7c344c97a4",
+        "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Shivani Upadhyay",
+          "Nandan Thakur",
+          "Ronak Pradeep",
+          "Nick Craswell",
+          "Daniel Campos",
+          "Jimmy Lin"
+        ],
+        "published": "2026-03-10T16:49:18Z",
+        "url": "http://arxiv.org/abs/2603.09891v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.7307625796657928,
+        "semantic_score": 0.6625083684921265,
+        "keyword_score": 4.70912711928948,
+        "graph_score": 0.33141987047369387,
+        "normalized_retrieval_score": 0.9457932692307692,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:0149895b4afa2bfb28b920fed4a22181e80db9c3ea5832143889af89176c3ca1",
+                "kind": "concept",
+                "label": "augmented"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "concept:e661f4c935e8a5a83349afb5e347695c2e972e967b50efcd618f93b0b7b4c24b",
+                "kind": "concept",
+                "label": "generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+                "kind": "concept",
+                "label": "rag"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2607.01852",
+            "related_title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "citation_id": "S4",
+        "paper_id": "2501.15470",
+        "chunk_id": "243c4ce631588ccffaf66c602e028c6f662ca60b1bdb26c55d2d883f179d4833",
+        "title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Xiaohan Yu",
+          "Zhihan Yang",
+          "Chong Chen"
+        ],
+        "published": "2025-01-26T10:16:42Z",
+        "url": "http://arxiv.org/abs/2501.15470v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.MA"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.673576552017547,
+        "semantic_score": 0.654790997505188,
+        "keyword_score": 4.6100451469897905,
+        "graph_score": 0.23329613283342926,
+        "normalized_retrieval_score": 0.910650623885918,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2607.01852",
+            "related_title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "citation_id": "S5",
+        "paper_id": "2411.08891",
+        "chunk_id": "62cd0819fee4deff821f56719ac6b6e21529e35050c260b0d4473419d5074866",
+        "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Chaeyun Jang",
+          "Deukhwan Cho",
+          "Seanie Lee",
+          "Hyungi Lee",
+          "Juho Lee"
+        ],
+        "published": "2024-10-28T06:41:05Z",
+        "url": "http://arxiv.org/abs/2411.08891v5",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6571763128937201,
+        "semantic_score": 0.6206267476081848,
+        "keyword_score": 4.685176689646479,
+        "graph_score": 0.2102378265732759,
+        "normalized_retrieval_score": 0.8978354978354978,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+                "kind": "concept",
+                "label": "documents"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+                "kind": "concept",
+                "label": "rag"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2607.01852",
+            "related_title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "citation_id": "S6",
+        "paper_id": "2607.01852",
+        "chunk_id": "f11b5e4b0a1a1cafc52205bba7c23c77dd9c1bbed536641617756078aa36b2f8",
+        "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Valentin J. J. Kreileder",
+          "Johannes Reisinger",
+          "Andreas Fischer"
+        ],
+        "published": "2026-07-02T08:12:35Z",
+        "url": "http://arxiv.org/abs/2607.01852v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.627690997260691,
+        "semantic_score": 0.6038457155227661,
+        "keyword_score": 4.7019828969192865,
+        "graph_score": 0.1460447279855356,
+        "normalized_retrieval_score": 0.8870389884088514,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "citation_id": "S7",
+        "paper_id": "2502.01113",
+        "chunk_id": "1b8db15242246ce1ffe9e14d6f6bca72b95d4614ab6fe779144aee8092f18b81",
+        "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Linhao Luo",
+          "Zicheng Zhao",
+          "Gholamreza Haffari",
+          "Dinh Phung",
+          "Chen Gong",
+          "Shirui Pan"
+        ],
+        "published": "2025-02-03T07:04:29Z",
+        "url": "http://arxiv.org/abs/2502.01113v3",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6239617084560716,
+        "semantic_score": 0.60543292760849,
+        "keyword_score": 4.679463433506211,
+        "graph_score": 0.1506256109879705,
+        "normalized_retrieval_score": 0.878834991708126,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "citation_id": "S8",
+        "paper_id": "2409.13707",
+        "chunk_id": "9b8073737b241de075a23e0c3c6f9140b82f12c2b10952f25ee007ce880e78c1",
+        "title": "Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Paulina Toro Isaza",
+          "Michael Nidd",
+          "Noah Zheutlin",
+          "Jae-wook Ahn",
+          "Chidansh Amitkumar Bhatt",
+          "Yu Deng",
+          "Ruchi Mahindru",
+          "Martin Franz",
+          "Hans Florian",
+          "Salim Roukos"
+        ],
+        "published": "2024-09-06T13:06:29Z",
+        "url": "http://arxiv.org/abs/2409.13707v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6174076550375622,
+        "semantic_score": 0.6255782246589661,
+        "keyword_score": 4.498011275999569,
+        "graph_score": 0.1453241781290743,
+        "normalized_retrieval_score": 0.8716064502959787,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "citation_id": "S9",
+        "paper_id": "2505.04680",
+        "chunk_id": "89ece1915e63d4ccfc11cfed9d2cf645a83fb8b0a62efb71c82959fab419b342",
+        "title": "Retrieval Augmented Generation Evaluation for Health Documents",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Mario Ceresa",
+          "Lorenzo Bertolini",
+          "Valentin Comte",
+          "Nicholas Spadaro",
+          "Barbara Raffael",
+          "Brigitte Toussaint",
+          "Sergio Consoli",
+          "Amalia Muñoz Piñeiro",
+          "Alex Patak",
+          "Maddalena Querci",
+          "Tobias Wiesenthal"
+        ],
+        "published": "2025-05-07T16:12:53Z",
+        "url": "http://arxiv.org/abs/2505.04680v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6082462712322079,
+        "semantic_score": 0.63399338722229,
+        "keyword_score": 4.29736889793651,
+        "graph_score": 0.14962520071947374,
+        "normalized_retrieval_score": 0.8551960784313725,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+                "kind": "concept",
+                "label": "documents"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:9b16b44d0e0a5cac4f968befb0b5b5eba913f9ef3dfa1501ed728b6ead72a357",
+                "kind": "concept",
+                "label": "documents"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "citation_id": "S10",
+        "paper_id": "2604.19899",
+        "chunk_id": "293ff1922d34837e44b900b343ebe9d243c843b671ce45514e24d007eba37782",
+        "title": "A Reproducibility Study of Metacognitive Retrieval-Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Gabriel Iturra-Bocaz",
+          "Petra Galuscakova"
+        ],
+        "published": "2026-04-21T18:22:15Z",
+        "url": "http://arxiv.org/abs/2604.19899v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.591396908349176,
+        "semantic_score": 0.5967051982879639,
+        "keyword_score": 4.519094228621824,
+        "graph_score": 0.11507776351281415,
+        "normalized_retrieval_score": 0.8478764478764478,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.06983",
+            "related_title": "Active Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:0149895b4afa2bfb28b920fed4a22181e80db9c3ea5832143889af89176c3ca1",
+                "kind": "concept",
+                "label": "augmented"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2406.13249",
+            "related_title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2603.09891",
+            "related_title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:0068339c4799cc99ea88777688e2d105e65cb444e30a5089e3acc21d8dd1dbba",
+                "kind": "concept",
+                "label": "retrieval augmented"
+              },
+              {
+                "node_id": "concept:0149895b4afa2bfb28b920fed4a22181e80db9c3ea5832143889af89176c3ca1",
+                "kind": "concept",
+                "label": "augmented"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+                "kind": "concept",
+                "label": "rag"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2501.15470",
+            "related_title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:8c19f244b28169cbf578788c399ae21e12fd7ef3acbec9ce0074e27d377116f1",
+                "kind": "concept",
+                "label": "augmented generation"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2411.08891",
+            "related_title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+            "shared_nodes": [
+              {
+                "node_id": "category:d609868f1a5a4d7114684e194bcfa4f0b34c38b2d48bfa094756c729b4b5fba4",
+                "kind": "category",
+                "label": "cs.IR"
+              },
+              {
+                "node_id": "concept:6e51d6a3d90b6a3243d38e6da6b3f31f49867c1360beba83da8ca9630f9672c7",
+                "kind": "concept",
+                "label": "retrieval"
+              },
+              {
+                "node_id": "concept:a3e690053061793bb12ad4c32aace5856f57f1694d3608df1379d240ce1bbc5b",
+                "kind": "concept",
+                "label": "rag"
+              },
+              {
+                "node_id": "topic:5825ba7f3ae0ae0ef7a1eea498b5dbad0170f2da5ef18923e1a635b03f0b5ded",
+                "kind": "topic",
+                "label": "retrieval_augmented_generation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence_scope": "abstract"
+  }
+}

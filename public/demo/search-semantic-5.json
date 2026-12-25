@@ -1,0 +1,163 @@
+{
+  "request": {
+    "query": "Retrieval augmented generation",
+    "mode": "semantic",
+    "top_k": 5
+  },
+  "result": {
+    "query": "Retrieval augmented generation",
+    "mode": "semantic",
+    "requested_top_k": 5,
+    "returned_papers": 5,
+    "papers": [
+      {
+        "rank": 1,
+        "citation_id": "S1",
+        "paper_id": "2305.06983",
+        "chunk_id": "8d715a888b294f86ece19b4d17ae2789b0bbce2126fb3bb113dfc791a0c99790",
+        "title": "Active Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Qian Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "published": "2023-05-11T17:13:40Z",
+        "url": "http://arxiv.org/abs/2305.06983v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.7407642006874084,
+        "semantic_score": 0.7407642006874084,
+        "keyword_score": null
+      },
+      {
+        "rank": 2,
+        "citation_id": "S2",
+        "paper_id": "2406.13249",
+        "chunk_id": "98557e7baa42742b4f8ac7f223134447a454fcff3d16197eb172d4965b79f44b",
+        "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Fuda Ye",
+          "Shuangyin Li",
+          "Yongqi Zhang",
+          "Lei Chen"
+        ],
+        "published": "2024-06-19T06:19:48Z",
+        "url": "http://arxiv.org/abs/2406.13249v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.7269812822341919,
+        "semantic_score": 0.7269812822341919,
+        "keyword_score": null
+      },
+      {
+        "rank": 3,
+        "citation_id": "S3",
+        "paper_id": "2603.09891",
+        "chunk_id": "c91ba1918101fe00efc0ede2f6325851c6eb8575be41b0e2495afc7c344c97a4",
+        "title": "Overview of the TREC 2025 Retrieval Augmented Generation (RAG) Track",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Shivani Upadhyay",
+          "Nandan Thakur",
+          "Ronak Pradeep",
+          "Nick Craswell",
+          "Daniel Campos",
+          "Jimmy Lin"
+        ],
+        "published": "2026-03-10T16:49:18Z",
+        "url": "http://arxiv.org/abs/2603.09891v1",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6625083684921265,
+        "semantic_score": 0.6625083684921265,
+        "keyword_score": null
+      },
+      {
+        "rank": 4,
+        "citation_id": "S4",
+        "paper_id": "2501.15470",
+        "chunk_id": "243c4ce631588ccffaf66c602e028c6f662ca60b1bdb26c55d2d883f179d4833",
+        "title": "CogPlanner: Unveiling the Potential of Agentic Multimodal Retrieval Augmented Generation with Planning",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Xiaohan Yu",
+          "Zhihan Yang",
+          "Chong Chen"
+        ],
+        "published": "2025-01-26T10:16:42Z",
+        "url": "http://arxiv.org/abs/2501.15470v2",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.MA"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.654790997505188,
+        "semantic_score": 0.654790997505188,
+        "keyword_score": null
+      },
+      {
+        "rank": 5,
+        "citation_id": "S5",
+        "paper_id": "2411.08891",
+        "chunk_id": "37d535aed0e151a61cd4c321ca1562866b44081ec0c74c67a5d222f513dd8a51",
+        "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Chaeyun Jang",
+          "Deukhwan Cho",
+          "Seanie Lee",
+          "Hyungi Lee",
+          "Juho Lee"
+        ],
+        "published": "2024-10-28T06:41:05Z",
+        "url": "http://arxiv.org/abs/2411.08891v5",
+        "topics": [
+          "retrieval_augmented_generation"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "semantic",
+        "score": 0.6471616625785828,
+        "semantic_score": 0.6471616625785828,
+        "keyword_score": null
+      }
+    ],
+    "evidence_scope": "abstract"
+  }
+}

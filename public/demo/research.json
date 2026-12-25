@@ -1,0 +1,704 @@
+{
+  "request": {
+    "question": "How can language models reduce hallucinations?"
+  },
+  "result": {
+    "question": "How can language models reduce hallucinations?",
+    "run_id": "32a94b27c5b24968822ff4d2c06723f0",
+    "plan": {
+      "original_question": "How can language models reduce hallucinations?",
+      "keywords": [
+        "hallucinations",
+        "language",
+        "models",
+        "reduce"
+      ],
+      "search_query": "How can language models reduce hallucinations?",
+      "fallback_query": "hallucinations language models reduce",
+      "objectives": [
+        "Retrieve relevant scientific evidence",
+        "Preserve original source identifiers",
+        "Identify evidence limitations",
+        "Produce a citation-grounded research brief"
+      ],
+      "preferred_mode": "graphrag"
+    },
+    "evidence": [
+      {
+        "rank": 1,
+        "citation_id": "S1",
+        "paper_id": "2305.13534",
+        "chunk_id": "da0dbe00d8a9fbae15cd7830b5a4d4505096ac5dbcc734275493dfdaf8116145",
+        "title": "How Language Model Hallucinations Can Snowball",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Muru Zhang",
+          "Ofir Press",
+          "William Merrill",
+          "Alisa Liu",
+          "Noah A. Smith"
+        ],
+        "published": "2023-05-22T23:14:28Z",
+        "url": "http://arxiv.org/abs/2305.13534v1",
+        "topics": [
+          "evidence_verification"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 1.0,
+        "semantic_score": 0.6906620264053345,
+        "keyword_score": 8.631863710525266,
+        "graph_score": 1.0,
+        "normalized_retrieval_score": 1.0,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2610.27041",
+            "related_title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2510.18439",
+            "related_title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2407.08039",
+            "related_title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2505.17345",
+            "related_title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2506.22486",
+            "related_title": "Hallucination Detection with Small Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "citation_id": "S2",
+        "paper_id": "2610.27041",
+        "chunk_id": "9aaea0a735b307e6cf02058274e7d6e351d0e039356083906e2f6269e63623bc",
+        "title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Allison Chen",
+          "William Yang",
+          "Salma Abdel Magid",
+          "Jonathan Williams",
+          "Olga Russakovsky",
+          "Esin Tureci"
+        ],
+        "published": "2026-10-19T17:34:35Z",
+        "url": "http://arxiv.org/abs/2610.27041v3",
+        "topics": [
+          "evidence_verification"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.7835537569722029,
+        "semantic_score": 0.6264864206314087,
+        "keyword_score": 8.153702997889189,
+        "graph_score": 0.49011790652025344,
+        "normalized_retrieval_score": 0.9415576764463296,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.13534",
+            "related_title": "How Language Model Hallucinations Can Snowball",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2510.18439",
+            "related_title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+            "shared_nodes": [
+              {
+                "node_id": "concept:c1d2c1df9eabd696f6fa30bd829fabe1d0dfb1760876a381717729f6f0442add",
+                "kind": "concept",
+                "label": "signals"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2407.08039",
+            "related_title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2505.17345",
+            "related_title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2506.22486",
+            "related_title": "Hallucination Detection with Small Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:60da9a4c42cd88c703d0af25938d3ec64b9a7c21951c91ec34a254d37a23d080",
+                "kind": "category",
+                "label": "cs.AI"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "citation_id": "S3",
+        "paper_id": "2510.18439",
+        "chunk_id": "a25187217ae9d9fc89ad884564d746dd2ef7c16b7e62c1ba4d7ec17904211558",
+        "title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Yasser Hamidullah",
+          "Koel Dutta Chowdhury",
+          "Yusser Al Ghussin",
+          "Shakib Yazdani",
+          "Cennet Oguz",
+          "Josef van Genabith",
+          "Cristina España-Bonet"
+        ],
+        "published": "2025-10-21T09:13:46Z",
+        "url": "http://arxiv.org/abs/2510.18439v3",
+        "topics": [
+          "evidence_verification"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.7032470599389419,
+        "semantic_score": 0.5806533098220825,
+        "keyword_score": 8.043750182826834,
+        "graph_score": 0.3414964022885389,
+        "normalized_retrieval_score": 0.8980358755968512,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.13534",
+            "related_title": "How Language Model Hallucinations Can Snowball",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2610.27041",
+            "related_title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "concept:c1d2c1df9eabd696f6fa30bd829fabe1d0dfb1760876a381717729f6f0442add",
+                "kind": "concept",
+                "label": "signals"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2407.08039",
+            "related_title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2505.17345",
+            "related_title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2506.22486",
+            "related_title": "Hallucination Detection with Small Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "citation_id": "S4",
+        "paper_id": "2407.08039",
+        "chunk_id": "f652acf3645c15ea86c4b05a4acaae73f1e7152961beb36636d3521d6cac4d4e",
+        "title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Yuji Zhang",
+          "Sha Li",
+          "Jiateng Liu",
+          "Pengfei Yu",
+          "Yi R. Fung",
+          "Jing Li",
+          "Manling Li",
+          "Heng Ji"
+        ],
+        "published": "2024-07-10T20:37:42Z",
+        "url": "http://arxiv.org/abs/2407.08039v1",
+        "topics": [
+          "evidence_verification"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6621016315676174,
+        "semantic_score": 0.6492151021957397,
+        "keyword_score": 6.174776583977385,
+        "graph_score": 0.23341406342140977,
+        "normalized_retrieval_score": 0.8929333990309599,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.13534",
+            "related_title": "How Language Model Hallucinations Can Snowball",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2610.27041",
+            "related_title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2510.18439",
+            "related_title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2505.17345",
+            "related_title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "concept:2c229d9fff93795f5e6a9d9b9ac19d6d1211b7c82c052a0aac3c95e7449137a0",
+                "kind": "concept",
+                "label": "hallucination"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2506.22486",
+            "related_title": "Hallucination Detection with Small Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "citation_id": "S5",
+        "paper_id": "2505.17345",
+        "chunk_id": "1a1039560e48720bf51f7b44b76588da4f3427a343b80f2176c72646057a24bf",
+        "title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+        "text": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+        "authors": [
+          "Justin D. Norman",
+          "Michael U. Rivera",
+          "D. Alex Hughes"
+        ],
+        "published": "2025-05-22T23:36:28Z",
+        "url": "http://arxiv.org/abs/2505.17345v2",
+        "topics": [
+          "evidence_verification"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "evidence_scope": "abstract",
+        "retrieval_mode": "graphrag",
+        "score": 0.6383842791129566,
+        "semantic_score": 0.6829230785369873,
+        "keyword_score": 5.444398064244888,
+        "graph_score": 0.19472496843836,
+        "normalized_retrieval_score": 0.8772777540915854,
+        "is_seed_paper": true,
+        "graph_relationships": [
+          {
+            "related_paper_id": "2305.13534",
+            "related_title": "How Language Model Hallucinations Can Snowball",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2610.27041",
+            "related_title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2510.18439",
+            "related_title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2407.08039",
+            "related_title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "concept:2c229d9fff93795f5e6a9d9b9ac19d6d1211b7c82c052a0aac3c95e7449137a0",
+                "kind": "concept",
+                "label": "hallucination"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          },
+          {
+            "related_paper_id": "2506.22486",
+            "related_title": "Hallucination Detection with Small Language Models",
+            "shared_nodes": [
+              {
+                "node_id": "category:fd2d33f8407e93bd5813d7324e11ea6e033ebac1af4e6bac095dd103658737bb",
+                "kind": "category",
+                "label": "cs.CL"
+              },
+              {
+                "node_id": "topic:c90e51a4c3d9899816ce78f91d542f0dce0462d281120dc0d8a19bf96364f074",
+                "kind": "topic",
+                "label": "evidence_verification"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "analysis": {},
+    "critique": {
+      "sufficient_evidence": true,
+      "relevant_source_count": 5,
+      "total_sources": 5,
+      "retry_recommended": false,
+      "decision": "PROCEED"
+    },
+    "answer": "Scientific text omitted from the public demo. Consult the linked original paper or run VeritasAI locally.",
+    "citations": [
+      {
+        "citation_id": "S1",
+        "paper_id": "2305.13534",
+        "title": "How Language Model Hallucinations Can Snowball",
+        "url": "http://arxiv.org/abs/2305.13534v1",
+        "evidence_scope": "abstract"
+      },
+      {
+        "citation_id": "S2",
+        "paper_id": "2610.27041",
+        "title": "Robustness of Internal Signals for Hallucination Detection in Vision-Language Models",
+        "url": "http://arxiv.org/abs/2610.27041v3",
+        "evidence_scope": "abstract"
+      },
+      {
+        "citation_id": "S3",
+        "paper_id": "2510.18439",
+        "title": "Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation",
+        "url": "http://arxiv.org/abs/2510.18439v3",
+        "evidence_scope": "abstract"
+      },
+      {
+        "citation_id": "S4",
+        "paper_id": "2407.08039",
+        "title": "Knowledge Overshadowing Causes Amalgamated Hallucination in Large Language Models",
+        "url": "http://arxiv.org/abs/2407.08039v1",
+        "evidence_scope": "abstract"
+      },
+      {
+        "citation_id": "S5",
+        "paper_id": "2505.17345",
+        "title": "The Case for Repeatable, Open, and Expert-Grounded Hallucination Benchmarks in Large Language Models",
+        "url": "http://arxiv.org/abs/2505.17345v2",
+        "evidence_scope": "abstract"
+      }
+    ],
+    "trace": [
+      {
+        "agent": "research_planner",
+        "status": "COMPLETED",
+        "duration_ms": 0.089,
+        "details": {
+          "keywords": 4,
+          "preferred_mode": "graphrag"
+        }
+      },
+      {
+        "agent": "retrieval_agent",
+        "status": "COMPLETED",
+        "duration_ms": 47.226,
+        "details": {
+          "mode": "graphrag",
+          "attempt": 1,
+          "retrieved": 5,
+          "unique_sources": 5
+        }
+      },
+      {
+        "agent": "evidence_analyst",
+        "status": "COMPLETED",
+        "duration_ms": 0.679,
+        "details": {
+          "sources_analyzed": 5,
+          "excerpts": 10
+        }
+      },
+      {
+        "agent": "critic_agent",
+        "status": "COMPLETED",
+        "duration_ms": 0.016,
+        "details": {
+          "sufficient_evidence": true,
+          "relevant_source_count": 5,
+          "total_sources": 5,
+          "retry_recommended": false,
+          "decision": "PROCEED"
+        }
+      },
+      {
+        "agent": "synthesis_agent",
+        "status": "COMPLETED",
+        "duration_ms": 0.035,
+        "details": {
+          "citations": 5,
+          "mode": "extractive"
+        }
+      },
+      {
+        "agent": "supervisor_agent",
+        "status": "COMPLETED",
+        "duration_ms": 0.044,
+        "details": {
+          "status": "COMPLETED",
+          "checks_passed": 6,
+          "total_checks": 6
+        }
+      }
+    ],
+    "attempts": 1,
+    "status": "COMPLETED",
+    "limitations": [
+      "Evidence is limited to scientific abstracts.",
+      "Retrieved papers may include unreviewed preprints.",
+      "Lexical coverage is not factual confidence.",
+      "Scientific claims have not been independently verified.",
+      "Contradiction and entailment checks are not yet implemented."
+    ],
+    "validation": {
+      "answer_present": true,
+      "citation_ids_unique": true,
+      "citation_references_valid": true,
+      "citation_metadata_valid": true,
+      "excerpts_grounded": true,
+      "limitations_present": true
+    }
+  }
+}

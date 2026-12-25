@@ -1,0 +1,49 @@
+name: VeritasAI Public Dashboard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  public-dashboard:
+    runs-on: ubuntu-latest
+
+    env:
+      VITE_PUBLIC_DEMO: "true"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production dashboard
+        run: npm run build
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Prepare test report directory
+        run: mkdir -p ../outputs/release
+
+      - name: Run public browser tests
+        run: npx playwright test --config=playwright.demo.config.ts --reporter=list
+
+      - name: Upload production build
+        uses: actions/upload-artifact@v4
+        with:
+          name: veritasai-public-dashboard
+          path: dist/

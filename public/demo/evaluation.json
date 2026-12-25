@@ -1,0 +1,84 @@
+{
+  "retrieval": {
+    "evaluation_queries": 10,
+    "evaluated_searches": 30,
+    "evaluation_type": "topic_label_proxy",
+    "comparisons": {
+      "keyword": {
+        "precision_at_k": 0.62,
+        "recall_at_k": 0.155,
+        "mrr": 0.8,
+        "ndcg_at_k": 0.6431,
+        "median_latency_ms": 1.193,
+        "mean_latency_ms": 1.266
+      },
+      "semantic": {
+        "precision_at_k": 0.92,
+        "recall_at_k": 0.23,
+        "mrr": 0.9333,
+        "ndcg_at_k": 0.9146,
+        "median_latency_ms": 13.864,
+        "mean_latency_ms": 14.018
+      },
+      "hybrid": {
+        "precision_at_k": 0.84,
+        "recall_at_k": 0.21,
+        "mrr": 0.875,
+        "ndcg_at_k": 0.8248,
+        "median_latency_ms": 14.563,
+        "mean_latency_ms": 14.614
+      }
+    }
+  },
+  "graph_retrieval": {
+    "evaluation_queries": 10,
+    "evaluation_type": "topic_label_proxy",
+    "comparisons": {
+      "hybrid": {
+        "precision_at_k": 0.84,
+        "recall_at_k": 0.21,
+        "mrr": 0.875,
+        "ndcg_at_k": 0.8248,
+        "median_latency_ms": 14.328
+      },
+      "graphrag": {
+        "precision_at_k": 0.84,
+        "recall_at_k": 0.21,
+        "mrr": 0.875,
+        "ndcg_at_k": 0.8248,
+        "median_latency_ms": 33.003
+      }
+    }
+  },
+  "verification": {
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "controlled_examples": 12,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "claims_assessed": 10,
+    "verdict_distribution": {
+      "INSUFFICIENT_EVIDENCE": 6,
+      "CONTRADICTORY_EVIDENCE": 4
+    }
+  },
+  "mcp": {
+    "protocol_version": "2025-11-25",
+    "tools_executed": 6,
+    "resources_read": 3,
+    "total_seconds": 21.019,
+    "tool_execution_seconds": {
+      "system_health": 0.008,
+      "corpus_statistics": 0.005,
+      "knowledge_graph_summary": 0.004,
+      "search_papers": 0.699,
+      "research_question": 0.041,
+      "verify_claim": 0.903
+    }
+  },
+  "limitations": [
+    "Retrieval relevance uses topic-label proxies.",
+    "NLI evaluation uses a small controlled dataset.",
+    "Citation integrity does not prove factual truth.",
+    "MCP measurements come from one integration run."
+  ]
+}
