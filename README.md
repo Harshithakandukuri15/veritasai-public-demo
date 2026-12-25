@@ -65,7 +65,7 @@ flowchart LR
 - Playwright
 - Vercel
 
-### Separate Local Research Engine
+### Local Research Engine
 
 - Python
 - FastAPI
@@ -103,8 +103,8 @@ npx playwright test --config=playwright.demo.config.ts --reporter=list
 
 ## Public Demonstration Scope
 
-This repository contains the recorded public dashboard,
-not the complete local research engine.
+This repository contains the recorded public dashboard
+and the local research engine source code.
 
 Scientific text is minimized. Paper metadata, source
 links and recorded engineering metrics are retained.
@@ -125,3 +125,23 @@ Harshitha Kandukuri
 Master's in Data Engineering and Artificial Intelligence
 
 ESILV, Paris, France.
+
+## Complete Research Engine Source
+
+The engine directory contains the Python implementation
+of scientific ingestion, embedding generation, hybrid
+retrieval, knowledge graphs, research agents, evidence
+verification, MCP integration and the FastAPI backend.
+
+The repository root contains the verified React public
+dashboard and recorded metadata snapshots.
+
+Raw scientific datasets, generated vector indexes,
+model caches and private execution outputs are excluded.
+
+The local research engine requires its dependencies,
+scientific data and generated indexes before execution.
+
+The public dashboard operates independently of the
+local engine and does not perform live AI inference.
+

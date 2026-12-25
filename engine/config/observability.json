@@ -1,0 +1,11 @@
+{
+  "benchmark_repetitions": 3,
+  "retrieval_top_k": 5,
+  "latency_percentile": 95,
+  "record_process_memory": true,
+  "record_cpu_time": true,
+  "record_raw_queries": false,
+  "record_error_messages": false,
+  "evaluation_scope": "local_controlled_benchmark",
+  "paid_api_enabled": false
+}

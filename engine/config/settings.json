@@ -1,0 +1,17 @@
+{
+  "project": "VeritasAI",
+  "version": "0.1.0",
+  "environment": "development",
+  "research": {
+    "max_papers": 100,
+    "chunk_size": 500,
+    "chunk_overlap": 80,
+    "retrieval_top_k": 10
+  },
+  "evaluation": {
+    "random_seed": 42
+  },
+  "security": {
+    "store_api_keys_in_source": false
+  }
+}

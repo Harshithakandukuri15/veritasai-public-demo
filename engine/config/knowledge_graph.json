@@ -1,0 +1,11 @@
+{
+  "concepts_per_paper": 8,
+  "minimum_document_frequency": 2,
+  "maximum_features": 2000,
+  "seed_papers": 10,
+  "pagerank_alpha": 0.85,
+  "graph_weight": 0.35,
+  "retrieval_weight": 0.65,
+  "top_k": 5,
+  "evaluation_k": 5
+}

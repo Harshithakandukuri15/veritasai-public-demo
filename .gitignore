@@ -6,3 +6,16 @@ playwright-report/
 .env
 .env.local
 *.log
+
+# Python research engine
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+.env.local
+engine/data/
+engine/outputs/
+engine/logs/
+*.pem
+*.key

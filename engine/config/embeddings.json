@@ -1,0 +1,11 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "embedding_dimensions": 384,
+  "batch_size": 16,
+  "chunk_size_words": 120,
+  "chunk_overlap_words": 25,
+  "max_sequence_length": 256,
+  "normalize_embeddings": true,
+  "cpu_threads": 2
+}

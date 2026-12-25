@@ -1,0 +1,62 @@
+[
+  {
+    "premise": "The experiment included 100 participants.",
+    "hypothesis": "The experiment included 100 participants.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "The treatment reduced the measured error rate.",
+    "hypothesis": "The treatment reduced errors.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "The model was trained using English documents.",
+    "hypothesis": "English documents were used during training.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "All samples were stored at room temperature.",
+    "hypothesis": "The samples were stored at room temperature.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "The experiment included exactly 100 participants.",
+    "hypothesis": "The experiment included exactly 500 participants.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "The treatment did not reduce the error rate.",
+    "hypothesis": "The treatment reduced the error rate.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "The researchers used no external training data.",
+    "hypothesis": "The researchers used external training data.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "The experiment was conducted exclusively in France.",
+    "hypothesis": "The experiment was conducted exclusively in Japan.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "The researchers trained a language model.",
+    "hypothesis": "The model consumed 200 kilowatt hours.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "The experiment measured classification accuracy.",
+    "hypothesis": "The experiment used a dataset of 10000 images.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "The paper describes a retrieval algorithm.",
+    "hypothesis": "The authors work at a university in Paris.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "The system was evaluated on scientific documents.",
+    "hypothesis": "The system was implemented using Java.",
+    "expected": "neutral"
+  }
+]

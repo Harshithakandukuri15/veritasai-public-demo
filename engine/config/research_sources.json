@@ -1,0 +1,14 @@
+{
+  "source": "arxiv",
+  "endpoint": "https://export.arxiv.org/api/query",
+  "papers_per_topic": 20,
+  "request_interval_seconds": 4,
+  "timeout_seconds": 60,
+  "topics": {
+    "retrieval_augmented_generation": "all:\"retrieval augmented generation\"",
+    "large_language_models": "all:\"large language models\"",
+    "ai_agents": "all:\"language model agents\"",
+    "knowledge_graphs": "all:\"knowledge graph\" AND all:\"language model\"",
+    "evidence_verification": "all:\"hallucination\" AND all:\"language model\""
+  }
+}

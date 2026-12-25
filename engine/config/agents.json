@@ -1,0 +1,11 @@
+{
+  "retrieval_top_k": 5,
+  "minimum_sources": 3,
+  "maximum_question_length": 2000,
+  "maximum_evidence_sentences": 2,
+  "minimum_query_term_coverage": 0.15,
+  "enable_graph_retrieval": true,
+  "maximum_retrieval_attempts": 2,
+  "synthesis_mode": "extractive",
+  "llm_enabled": false
+}

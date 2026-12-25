@@ -1,0 +1,42 @@
+[
+  {
+    "query": "How does retrieval augmented generation improve factual accuracy?",
+    "topic": "retrieval_augmented_generation"
+  },
+  {
+    "query": "Combining external document retrieval with language model generation",
+    "topic": "retrieval_augmented_generation"
+  },
+  {
+    "query": "Training and evaluating large language models",
+    "topic": "large_language_models"
+  },
+  {
+    "query": "Improving reasoning and generalization in foundation models",
+    "topic": "large_language_models"
+  },
+  {
+    "query": "Autonomous language model agents for planning and tool use",
+    "topic": "ai_agents"
+  },
+  {
+    "query": "Multi-agent collaboration and task execution",
+    "topic": "ai_agents"
+  },
+  {
+    "query": "Knowledge graph construction using language models",
+    "topic": "knowledge_graphs"
+  },
+  {
+    "query": "Graph structured knowledge for scientific reasoning",
+    "topic": "knowledge_graphs"
+  },
+  {
+    "query": "Detecting hallucinations in generated language model answers",
+    "topic": "evidence_verification"
+  },
+  {
+    "query": "Factual consistency and hallucination evaluation",
+    "topic": "evidence_verification"
+  }
+]

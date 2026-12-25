@@ -1,0 +1,10 @@
+{
+  "server_name": "VeritasAI",
+  "server_version": "0.8.0",
+  "transport": "stdio",
+  "maximum_query_length": 2000,
+  "maximum_top_k": 10,
+  "default_top_k": 5,
+  "read_only": true,
+  "external_api_enabled": false
+}

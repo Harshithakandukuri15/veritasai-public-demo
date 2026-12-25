@@ -1,0 +1,12 @@
+{
+  "model_name": "cross-encoder/nli-deberta-v3-small",
+  "device": "cpu",
+  "batch_size": 4,
+  "maximum_tokens": 512,
+  "retrieval_top_k": 5,
+  "classification_threshold": 0.75,
+  "minimum_supporting_sources": 2,
+  "minimum_conflicting_sources": 1,
+  "entropy_log_base": 3,
+  "torch_threads": 2
+}

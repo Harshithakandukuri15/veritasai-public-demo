@@ -1,0 +1,37 @@
+[
+  {
+    "question": "How does retrieval augmented generation improve factual accuracy?",
+    "claims": [
+      "Retrieval augmented generation can improve factual accuracy.",
+      "Retrieval augmented generation eliminates all hallucinations."
+    ]
+  },
+  {
+    "question": "How can autonomous language model agents plan complex tasks?",
+    "claims": [
+      "Language model agents can perform multi-step planning.",
+      "Autonomous language model agents never make planning errors."
+    ]
+  },
+  {
+    "question": "How can knowledge graphs support scientific reasoning?",
+    "claims": [
+      "Knowledge graphs can support scientific reasoning.",
+      "Knowledge graphs guarantee that all scientific conclusions are correct."
+    ]
+  },
+  {
+    "question": "What methods reduce hallucinations in large language models?",
+    "claims": [
+      "External evidence can help detect language model hallucinations.",
+      "Language model hallucinations have been completely eliminated."
+    ]
+  },
+  {
+    "question": "How can researchers evaluate evidence reliability?",
+    "claims": [
+      "Scientific evidence reliability requires evaluation.",
+      "Retrieval similarity alone establishes scientific truth."
+    ]
+  }
+]
